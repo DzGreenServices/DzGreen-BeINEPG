@@ -124,22 +124,6 @@
     <display-name>entertainment_30</display-name>
     <icon src="https://assets.bein.com/mena/sites/3/2020/06/cartoonito.png" />
   </channel>
-  <programme start="20270101213000 +0000" stop="20270101231500 +0000" channel="beINMOVIES1">
-    <title lang="en">I Know What You Did Last Summer</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20270101231500 +0000" stop="20270102010000 +0000" channel="beINMOVIES1">
-    <title lang="en">Trim Season</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102023000 +0000" channel="beINMOVIES1">
-    <title lang="en">Tin Soldier</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102041500 +0000" channel="beINMOVIES1">
-    <title lang="en">Sniper: No Nation</title>
-    <category lang="en">Movies</category>
-  </programme>
   <programme start="20270102041500 +0000" stop="20270102064500 +0000" channel="beINMOVIES1">
     <title lang="en">Legends of the Condor Heroes: The Gallants</title>
     <category lang="en">Movies</category>
@@ -180,20 +164,16 @@
     <title lang="en">28 Years Later: The Bone Temple</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101204400 +0000" stop="20270101223000 +0000" channel="entertainment_1">
-    <title lang="en">Reawakening</title>
+  <programme start="20270103001500 +0000" stop="20270103014500 +0000" channel="beINMOVIES1">
+    <title lang="en">Nightborn</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270102000000 +0000" channel="entertainment_1">
-    <title lang="en">New Life</title>
+  <programme start="20270103014500 +0000" stop="20270103043000 +0000" channel="beINMOVIES1">
+    <title lang="en">Legends of the Condor Heroes: The Gallants</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102014400 +0000" channel="entertainment_1">
-    <title lang="en">Grafted</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20270102014400 +0000" stop="20270102031500 +0000" channel="entertainment_1">
-    <title lang="en">Anaconda</title>
+  <programme start="20270103043000 +0000" stop="20270103061500 +0000" channel="beINMOVIES1">
+    <title lang="en">The Travellers</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102031500 +0000" stop="20270102051500 +0000" channel="entertainment_1">
@@ -240,16 +220,20 @@
     <title lang="en">Fears</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101202900 +0000" stop="20270101231500 +0000" channel="entertainment_2">
-    <title lang="en">Django Unchained</title>
+  <programme start="20270103000000 +0000" stop="20270103014400 +0000" channel="entertainment_1">
+    <title lang="en">All You Need Is Blood</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101231500 +0000" stop="20270102011400 +0000" channel="entertainment_2">
-    <title lang="en">Lee</title>
+  <programme start="20270103014400 +0000" stop="20270103033000 +0000" channel="entertainment_1">
+    <title lang="en">The Devil's Teardrop</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102011400 +0000" stop="20270102024400 +0000" channel="entertainment_2">
-    <title lang="en">The Stepford Wives</title>
+  <programme start="20270103033000 +0000" stop="20270103050000 +0000" channel="entertainment_1">
+    <title lang="en">Khamsa - The Well of Oblivion</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103063200 +0000" channel="entertainment_1">
+    <title lang="en">Raging Midlife</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102024400 +0000" stop="20270102042900 +0000" channel="entertainment_2">
@@ -296,20 +280,20 @@
     <title lang="en">A Mouthful of Air</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101204400 +0000" stop="20270101224500 +0000" channel="entertainment_3">
-    <title lang="en">A Beautiful Day in the Neighborhood</title>
+  <programme start="20270102234400 +0000" stop="20270103014400 +0000" channel="entertainment_2">
+    <title lang="en">Here Now</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101224500 +0000" stop="20270102002900 +0000" channel="entertainment_3">
-    <title lang="en">Goosebumps</title>
+  <programme start="20270103014400 +0000" stop="20270103032900 +0000" channel="entertainment_2">
+    <title lang="en">The Girl in the Pool</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102002900 +0000" stop="20270102021400 +0000" channel="entertainment_3">
-    <title lang="en">The New Adventures of Pippi Longstocking</title>
+  <programme start="20270103032900 +0000" stop="20270103051400 +0000" channel="entertainment_2">
+    <title lang="en">The Stepford Wives</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102021400 +0000" stop="20270102034400 +0000" channel="entertainment_3">
-    <title lang="en">Madeline</title>
+  <programme start="20270103051400 +0000" stop="20270103065900 +0000" channel="entertainment_2">
+    <title lang="en">The Martini Shot</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102034400 +0000" stop="20270102051400 +0000" channel="entertainment_3">
@@ -360,12 +344,16 @@
     <title lang="en">Pixels</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270102000000 +0000" channel="entertainment_4">
-    <title lang="en">Spider-Man: Brand New Day</title>
+  <programme start="20270103004400 +0000" stop="20270103021400 +0000" channel="entertainment_3">
+    <title lang="en">The Emoji Movie</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102030000 +0000" channel="entertainment_4">
-    <title lang="en">Spider-Man: Brand New Day</title>
+  <programme start="20270103021400 +0000" stop="20270103034400 +0000" channel="entertainment_3">
+    <title lang="en">Destined to Ride</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20270103034400 +0000" stop="20270103052900 +0000" channel="entertainment_3">
+    <title lang="en">Cats in the Museum 2: Treasures of Egypt</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102060000 +0000" channel="entertainment_4">
@@ -396,16 +384,12 @@
     <title lang="en">Spider-Man: Brand New Day</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="entertainment_5">
-    <title lang="en">Mutiny</title>
+  <programme start="20270102235900 +0000" stop="20270103030000 +0000" channel="entertainment_4">
+    <title lang="en">Spider-Man: Brand New Day</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="entertainment_5">
-    <title lang="en">Mutiny</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="entertainment_5">
-    <title lang="en">Mutiny</title>
+  <programme start="20270103030000 +0000" stop="20270103060000 +0000" channel="entertainment_4">
+    <title lang="en">Spider-Man: Brand New Day</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="entertainment_5">
@@ -452,16 +436,16 @@
     <title lang="en">Mutiny</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101215500 +0000" stop="20270102001000 +0000" channel="entertainment_6">
-    <title lang="en">The Abyss</title>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="entertainment_5">
+    <title lang="en">Mutiny</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102001000 +0000" stop="20270102015000 +0000" channel="entertainment_6">
-    <title lang="en">28 Weeks Later</title>
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="entertainment_5">
+    <title lang="en">Mutiny</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102015000 +0000" stop="20270102033500 +0000" channel="entertainment_6">
-    <title lang="en">Code Name Banshee</title>
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="entertainment_5">
+    <title lang="en">Mutiny</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102033500 +0000" stop="20270102054500 +0000" channel="entertainment_6">
@@ -516,16 +500,16 @@
     <title lang="en">Alone</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101221000 +0000" stop="20270101234000 +0000" channel="entertainment_7">
-    <title lang="en">A Dark Place</title>
+  <programme start="20270103004500 +0000" stop="20270103023500 +0000" channel="entertainment_6">
+    <title lang="en">The Maze Runner</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101234000 +0000" stop="20270102012500 +0000" channel="entertainment_7">
-    <title lang="en">Vacation Friends 2</title>
+  <programme start="20270103023500 +0000" stop="20270103042500 +0000" channel="entertainment_6">
+    <title lang="en">Kill Bill: Volume 1</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102012500 +0000" stop="20270102025500 +0000" channel="entertainment_7">
-    <title lang="en">One Hour Photo</title>
+  <programme start="20270103042500 +0000" stop="20270103064000 +0000" channel="entertainment_6">
+    <title lang="en">Kill Bill: Volume 2</title>
     <category lang="en">Movies</category>
   </programme>
   <programme start="20270102025500 +0000" stop="20270102043000 +0000" channel="entertainment_7">
@@ -576,41 +560,21 @@
     <title lang="en">See How They Run</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="entertainment_8">
-    <title lang="en">My Hero Academia S2 | E20</title>
-    <category lang="en">Series</category>
+  <programme start="20270103000000 +0000" stop="20270103013500 +0000" channel="entertainment_7">
+    <title lang="en">Easter Sunday</title>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="entertainment_8">
-    <title lang="en">My Hero Academia S2 | E21</title>
-    <category lang="en">Series</category>
+  <programme start="20270103013500 +0000" stop="20270103032000 +0000" channel="entertainment_7">
+    <title lang="en">Vacation Friends 2</title>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270101233100 +0000" channel="entertainment_8">
-    <title lang="en">My Hero Academia S2 | E22</title>
-    <category lang="en">Series</category>
+  <programme start="20270103032000 +0000" stop="20270103051000 +0000" channel="entertainment_7">
+    <title lang="en">Crazy Heart</title>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101233100 +0000" stop="20270102000100 +0000" channel="entertainment_8">
-    <title lang="en">My Hero Academia S2 | E23</title>
-    <category lang="en">Series</category>
-  </programme>
-  <programme start="20270102000100 +0000" stop="20270102003100 +0000" channel="entertainment_8">
-    <title lang="en">My Hero Academia S2 | E24</title>
-    <category lang="en">Series</category>
-  </programme>
-  <programme start="20270102003100 +0000" stop="20270102010100 +0000" channel="entertainment_8">
-    <title lang="en">My Hero Academia S2 | E25</title>
-    <category lang="en">Series</category>
-  </programme>
-  <programme start="20270102010100 +0000" stop="20270102020900 +0000" channel="entertainment_8">
-    <title lang="en">Downton Abbey S1 | E1</title>
-    <category lang="en">Series</category>
-  </programme>
-  <programme start="20270102020900 +0000" stop="20270102030100 +0000" channel="entertainment_8">
-    <title lang="en">Outlander S2 | E2</title>
-    <category lang="en">Series</category>
-  </programme>
-  <programme start="20270102030100 +0000" stop="20270102040000 +0000" channel="entertainment_8">
-    <title lang="en">Outlander S2 | E3</title>
-    <category lang="en">Series</category>
+  <programme start="20270103051000 +0000" stop="20270103064500 +0000" channel="entertainment_7">
+    <title lang="en">Rio 2</title>
+    <category lang="en">Movies</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="entertainment_8">
     <title lang="en">Outlander S2 | E4</title>
@@ -692,28 +656,28 @@
     <title lang="en">Matlock S2 | E12</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="entertainment_9">
-    <title lang="en">S.W.A.T. S1 | E12</title>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="entertainment_8">
+    <title lang="en">Matlock S2 | E13</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="entertainment_9">
-    <title lang="en">S.W.A.T. S1 | E13</title>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="entertainment_8">
+    <title lang="en">Matlock S2 | E14</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="entertainment_9">
-    <title lang="en">S.W.A.T. S1 | E14</title>
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="entertainment_8">
+    <title lang="en">The Good Doctor S5 | E8</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="entertainment_9">
-    <title lang="en">S.W.A.T. S1 | E15</title>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="entertainment_8">
+    <title lang="en">The Good Doctor S5 | E9</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="entertainment_9">
-    <title lang="en">The Mayor of Kingstown S2 | E1</title>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="entertainment_8">
+    <title lang="en">The Good Doctor S5 | E10</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="entertainment_9">
-    <title lang="en">The Mayor of Kingstown S2 | E2</title>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="entertainment_8">
+    <title lang="en">The Good Doctor S5 | E11</title>
     <category lang="en">Series</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="entertainment_9">
@@ -796,28 +760,40 @@
     <title lang="en">Lawmen: Bass Reeves S1 | E2</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101215900 +0000" stop="20270101230000 +0000" channel="entertainment_10">
-    <title lang="en">Ala Ad Elhob S1 | E15</title>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="entertainment_9">
+    <title lang="en">Lawmen: Bass Reeves S1 | E3</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="entertainment_10">
-    <title lang="en">Ala Ad Elhob S1 | E16</title>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="entertainment_9">
+    <title lang="en">Lawmen: Bass Reeves S1 | E4</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="entertainment_10">
-    <title lang="en">Benayat Hab Elreeh S1 | E19</title>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E13</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102015900 +0000" channel="entertainment_10">
-    <title lang="en">Benayat Hab Elreeh S1 | E20</title>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E14</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102015900 +0000" stop="20270102030000 +0000" channel="entertainment_10">
-    <title lang="en">Nafs S1 | E6</title>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E15</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="entertainment_10">
-    <title lang="en">Nafs S1 | E7</title>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E16</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E17</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E18</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="entertainment_9">
+    <title lang="en">Black Clover S3 | E19</title>
     <category lang="en">Series</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="entertainment_10">
@@ -900,29 +876,29 @@
     <title lang="en">Benayat Hab Elreeh S1 | E21</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101215900 +0000" stop="20270101225900 +0000" channel="entertainment_11">
-    <title lang="en">Assamak S1 | E23</title>
+  <programme start="20270102235900 +0000" stop="20270103005900 +0000" channel="entertainment_10">
+    <title lang="en">Benayat Hab Elreeh S1 | E22</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101225900 +0000" stop="20270101235900 +0000" channel="entertainment_11">
-    <title lang="en">Al Wajabat Al Saree'a S1 | E24</title>
+  <programme start="20270103005900 +0000" stop="20270103015900 +0000" channel="entertainment_10">
+    <title lang="en">Benayat Hab Elreeh S1 | E23</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101235900 +0000" stop="20270102005900 +0000" channel="entertainment_11">
-    <title lang="en">Tabliat Al Freekeh S1 | E9</title>
+  <programme start="20270103015900 +0000" stop="20270103025900 +0000" channel="entertainment_10">
+    <title lang="en">Nafs S1 | E9</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102005900 +0000" stop="20270102015900 +0000" channel="entertainment_11">
-    <title lang="en">Tabliat Jambary S1 | E10</title>
+  <programme start="20270103025900 +0000" stop="20270103035900 +0000" channel="entertainment_10">
+    <title lang="en">Nafs S1 | E10</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270102015900 +0000" stop="20270102025900 +0000" channel="entertainment_11">
-    <title lang="en">Hail W Zaafaran |EP26</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103035900 +0000" stop="20270103045900 +0000" channel="entertainment_10">
+    <title lang="en">Fe Lahdha S1 | E10</title>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20270102025900 +0000" stop="20270102035900 +0000" channel="entertainment_11">
-    <title lang="en">Hail W Zaafaran |EP27</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103045900 +0000" stop="20270103055900 +0000" channel="entertainment_10">
+    <title lang="en">Fe Lahdha S1 | E11</title>
+    <category lang="en">Series</category>
   </programme>
   <programme start="20270102035900 +0000" stop="20270102045900 +0000" channel="entertainment_11">
     <title lang="en">Hail W Zaafaran |EP28</title>
@@ -1004,41 +980,29 @@
     <title lang="en">Tabliah Samak S1 | E11</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="entertainment_12">
-    <title lang="en">100 Lahma - 55 Cooks Still Standing</title>
-    <category lang="en">Factual</category>
+  <programme start="20270102235900 +0000" stop="20270103010000 +0000" channel="entertainment_11">
+    <title lang="en">Tabliat Suhoor S1 | E12</title>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="entertainment_12">
-    <title lang="en">The Pioneer Woman - Tailgate Get-Togethers</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="entertainment_11">
+    <title lang="en">Tabliat Al Badhenjan S1 | E13</title>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102010000 +0000" channel="entertainment_12">
-    <title lang="en">100 Lahma - 71 Cooks Remain</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102014500 +0000" channel="entertainment_12">
-    <title lang="en">100 Lahma - 65 Cooks To Go</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102014500 +0000" stop="20270102020700 +0000" channel="entertainment_12">
-    <title lang="en">Diners, Drive-ins and Dives - Far-Flung Flavor</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102020700 +0000" stop="20270102023000 +0000" channel="entertainment_12">
-    <title lang="en">Diners, Drive-ins and Dives - Guy's Allstar Guests</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102025200 +0000" channel="entertainment_12">
-    <title lang="en">Beat Bobby Flay - The Queen Returns</title>
+  <programme start="20270103020000 +0000" stop="20270103025900 +0000" channel="entertainment_11">
+    <title lang="en">Hail W Zaafaran |EP29</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102025200 +0000" stop="20270102031500 +0000" channel="entertainment_12">
-    <title lang="en">Beat Bobby Flay - We'll Be The Judge</title>
+  <programme start="20270103025900 +0000" stop="20270103035900 +0000" channel="entertainment_11">
+    <title lang="en">Hail W Zaafaran |EP30</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102031500 +0000" stop="20270102040000 +0000" channel="entertainment_12">
-    <title lang="en">Kids Bbq Championship - Comfort Food Dessert Imposters</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103035900 +0000" stop="20270103045900 +0000" channel="entertainment_11">
+    <title lang="en">Al Dar Alkabira S2 EP 10</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103045900 +0000" stop="20270103055900 +0000" channel="entertainment_11">
+    <title lang="en">Al Dar Alkabira S2 EP 11</title>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="entertainment_12">
     <title lang="en">Dinner: Impossible - Island Livin'</title>
@@ -1124,61 +1088,49 @@
     <title lang="en">Tournament Of Champions - A Christmas Champ Is Crowned</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101220500 +0000" stop="20270101223000 +0000" channel="entertainment_13">
-    <title lang="en">Island Life - Seeking Sun In Orange Beach</title>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="entertainment_12">
+    <title lang="en">Bizarre Foods: Delicious Destinations - Alsace</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101225500 +0000" channel="entertainment_13">
-    <title lang="en">My Lottery Dream Home - Peace At Fort Pierce</title>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="entertainment_12">
+    <title lang="en">Bizarre Foods: Delicious Destinations - Guayaquil</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101225500 +0000" stop="20270101231500 +0000" channel="entertainment_13">
-    <title lang="en">My Lottery Dream Home - Brotherly Love</title>
+  <programme start="20270103010000 +0000" stop="20270103012200 +0000" channel="entertainment_12">
+    <title lang="en">Bizarre Foods: Delicious Destinations - Bermuda</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101231500 +0000" stop="20270101234000 +0000" channel="entertainment_13">
-    <title lang="en">Al Hayah Fe Al Bahama - Traffic Jams To Golf Carts</title>
+  <programme start="20270103012200 +0000" stop="20270103014500 +0000" channel="entertainment_12">
+    <title lang="en">Bizarre Foods: Delicious Destinations - North Carolinas Triangle</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101234000 +0000" stop="20270102000000 +0000" channel="entertainment_13">
-    <title lang="en">Al Hayah Fe Al Bahama - Treasure Cay Stole Their Heart</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102002500 +0000" channel="entertainment_13">
-    <title lang="en">Beachfront Bargain Hunt Renovation - Spontaneous In St. Croix</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102002500 +0000" stop="20270102004500 +0000" channel="entertainment_13">
-    <title lang="en">Beachfront Bargain Hunt Renovation - Saving On La Ceiba's Sands</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102004500 +0000" stop="20270102011000 +0000" channel="entertainment_13">
-    <title lang="en">House Hunters International - Being British In London</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102011000 +0000" stop="20270102013000 +0000" channel="entertainment_13">
-    <title lang="en">House Hunters International - No Bull in Pamplona</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102015500 +0000" channel="entertainment_13">
-    <title lang="en">Flip or Flop - Vegas Beach House</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102015500 +0000" stop="20270102021500 +0000" channel="entertainment_13">
-    <title lang="en">Flip or Flop - Lucky In Vegas</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102021500 +0000" stop="20270102024000 +0000" channel="entertainment_13">
-    <title lang="en">Tiny House Hunters - Free-Spirited Mom Goes Tiny</title>
+  <programme start="20270103014500 +0000" stop="20270103023000 +0000" channel="entertainment_12">
+    <title lang="en">Maktoua - Cooked With Care!</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102024000 +0000" stop="20270102030000 +0000" channel="entertainment_13">
-    <title lang="en">Tiny House Hunters - Free To Be Tiny</title>
+  <programme start="20270103023000 +0000" stop="20270103031500 +0000" channel="entertainment_12">
+    <title lang="en">Maktoua - Taco Brawl</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102034500 +0000" channel="entertainment_13">
-    <title lang="en">Motel Rescue - Solvang Solve</title>
+  <programme start="20270103031500 +0000" stop="20270103033700 +0000" channel="entertainment_12">
+    <title lang="en">Diners, Drive-ins and Dives - Bite Of Britain</title>
     <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103033700 +0000" stop="20270103040000 +0000" channel="entertainment_12">
+    <title lang="en">Diners, Drive-ins and Dives - Piggin' Out</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="entertainment_12">
+    <title lang="en">Diners, Drive-ins and Dives - Isle-Talian</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="entertainment_12">
+    <title lang="en">Diners, Drive-ins and Dives - East-West Flavorfest</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="entertainment_12">
+    <title lang="en">Maktoua - Spin It To Win It: Battle 2</title>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102034500 +0000" stop="20270102043200 +0000" channel="entertainment_13">
     <title lang="en">Botched Homes - The Ghosts Of Exxx-Wives' Past</title>
@@ -1312,37 +1264,61 @@
     <title lang="en">Al Hayah Fe Al Bahama - From Iowa To Eleuthera</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101221000 +0000" stop="20270101230000 +0000" channel="entertainment_14">
-    <title lang="en">Lost - Because You Left</title>
+  <programme start="20270102234000 +0000" stop="20270103000000 +0000" channel="entertainment_13">
+    <title lang="en">Al Hayah Fe Al Bahama - Out Of The Montreal Cold</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103002500 +0000" channel="entertainment_13">
+    <title lang="en">Beachfront Bargain Hunt Renovation - Our Own Piece Of Ocean Park</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103002500 +0000" stop="20270103004500 +0000" channel="entertainment_13">
+    <title lang="en">Beachfront Bargain Hunt Renovation - The Allure Of The North Shore</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103004500 +0000" stop="20270103011000 +0000" channel="entertainment_13">
+    <title lang="en">House Hunters International - Adventures In Tanzania</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103011000 +0000" stop="20270103013000 +0000" channel="entertainment_13">
+    <title lang="en">House Hunters International - Get Away To Hawke's Bay</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103015500 +0000" channel="entertainment_13">
+    <title lang="en">Flip or Flop - Design Nightmare</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103015500 +0000" stop="20270103021500 +0000" channel="entertainment_13">
+    <title lang="en">Flip or Flop - May I Have More Storage?</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103021500 +0000" stop="20270103024000 +0000" channel="entertainment_13">
+    <title lang="en">Tiny House Hunters - Colorado Couple Goes Tiny</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="entertainment_14">
-    <title lang="en">Next Level Chef - Auditions: Social Media</title>
+  <programme start="20270103024000 +0000" stop="20270103030000 +0000" channel="entertainment_13">
+    <title lang="en">Tiny House Hunters - Going Tiny To Travel</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="entertainment_14">
-    <title lang="en">The Amazing Race - The Longest Minute of Your Life</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103030000 +0000" stop="20270103032200 +0000" channel="entertainment_13">
+    <title lang="en">Cheap A$$ Beach Houses - The Honey-Do List</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="entertainment_14">
-    <title lang="en">Little Fires Everywhere - The Uncanny</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103032200 +0000" stop="20270103034500 +0000" channel="entertainment_13">
+    <title lang="en">Cheap A$$ Beach Houses - Fun Times And Bad Decisions</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="entertainment_14">
-    <title lang="en">How I Met Your Mother - Lucky Penny</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103034500 +0000" stop="20270103043200 +0000" channel="entertainment_13">
+    <title lang="en">My Lottery Dream Home - Dreams, Drama And Sunshine</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="entertainment_14">
-    <title lang="en">How I Met Your Mother - Stuff</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103043200 +0000" stop="20270103045700 +0000" channel="entertainment_13">
+    <title lang="en">My Lottery Dream Home - Gone Fishin' For A Dream Home</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="entertainment_14">
-    <title lang="en">How I Met Your Mother - Arrivederci, Fiero</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102041500 +0000" channel="entertainment_14">
-    <title lang="en">Lost - Because You Left</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103045700 +0000" stop="20270103051900 +0000" channel="entertainment_13">
+    <title lang="en">My Lottery Dream Home - So Young, So Rich</title>
+    <category lang="en">Factual</category>
   </programme>
   <programme start="20270102041500 +0000" stop="20270102050500 +0000" channel="entertainment_14">
     <title lang="en">Next Level Chef - Auditions: Social Media</title>
@@ -1452,40 +1428,32 @@
     <title lang="en">Lost - The Lie</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="entertainment_15">
-    <title lang="en">Bloomberg Primer</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="entertainment_15">
-    <title lang="en">Bloomberg Primer</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="entertainment_15">
-    <title lang="en">Bloomberg Wall Street Week</title>
+  <programme start="20270103000000 +0000" stop="20270103011000 +0000" channel="entertainment_14">
+    <title lang="en">Britain's Got Talent - Auditions 1</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="entertainment_15">
-    <title lang="en">The Circuit - Kalshi</title>
+  <programme start="20270103011000 +0000" stop="20270103020500 +0000" channel="entertainment_14">
+    <title lang="en">Little Fires Everywhere - Picture Perfect</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="entertainment_15">
-    <title lang="en">The Mishal Husain Show - Maggie Haberman</title>
+  <programme start="20270103020500 +0000" stop="20270103023000 +0000" channel="entertainment_14">
+    <title lang="en">How I Met Your Mother - Moving Day</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="entertainment_15">
-    <title lang="en">The Deal with Alex Rodriguez and Jason Kelly - Alexis Ohanian</title>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="entertainment_14">
+    <title lang="en">How I Met Your Mother - Bachelor Party</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="entertainment_15">
-    <title lang="en">The Deal with Alex Rodriguez and Jason Kelly - Nick Khan on Making WWE a Global Media Power</title>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="entertainment_14">
+    <title lang="en">How I Met Your Mother - Showdown</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="entertainment_15">
-    <title lang="en">The David Rubenstein Show - Strauss Zelnick, Take-Two Interactive CEO</title>
+  <programme start="20270103033000 +0000" stop="20270103043000 +0000" channel="entertainment_14">
+    <title lang="en">Lost - The Lie</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="entertainment_15">
-    <title lang="en">Bloomberg Originals</title>
+  <programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="entertainment_14">
+    <title lang="en">Little Fires Everywhere - The Uncanny</title>
     <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="entertainment_15">
@@ -1584,37 +1552,45 @@
     <title lang="en">The Circuit - Anthropic Co-Founders Dario and Daniela Amodei (Part 1)</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101224500 +0000" channel="entertainment_16">
-    <title lang="en">Kaif Faqd Aal Tudor Roe'ousahm - Anne Boleyn</title>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="entertainment_15">
+    <title lang="en">The Circuit - Anthropic Co-Founders Dario and Daniela Amodei (Part 2)</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="entertainment_15">
+    <title lang="en">The Mishal Husain Show - Hamid Karzai</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="entertainment_15">
+    <title lang="en">The Mishal Husain Show - Maggie Haberman</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="entertainment_15">
+    <title lang="en">The Circuit - The Rise and Reckoning of Jensen Huang</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="entertainment_15">
+    <title lang="en">How Larry Ellison Built His Empire</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101224500 +0000" stop="20270101233000 +0000" channel="entertainment_16">
-    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Roadblock Emergency</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="entertainment_15">
+    <title lang="en">Bloomberg Technology</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102003000 +0000" channel="entertainment_16">
-    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Absolute Destruction</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="entertainment_15">
+    <title lang="en">Bloomberg Originals</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102003000 +0000" stop="20270102011500 +0000" channel="entertainment_16">
-    <title lang="en">Asaleeb Al Baqaa - Killer Cold</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="entertainment_15">
+    <title lang="en">The Businessweek Show</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270102011500 +0000" stop="20270102020000 +0000" channel="entertainment_16">
-    <title lang="en">Asaleeb Al Baqaa - Into Raging Waters</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="entertainment_15">
+    <title lang="en">Post Credits - How The Kid Mero Went From the Internet to TV and Radio</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102024500 +0000" channel="entertainment_16">
-    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Deadline Danger</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102024500 +0000" stop="20270102033000 +0000" channel="entertainment_16">
-    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Blizzard Battle</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102041500 +0000" channel="entertainment_16">
-    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Pressure Pile-Up</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="entertainment_15">
+    <title lang="en">Bloomberg Investigates - A Fire Without End</title>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102041500 +0000" stop="20270102050000 +0000" channel="entertainment_16">
     <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Big Boss Battle</title>
@@ -1712,36 +1688,36 @@
     <title lang="en">Asrar Al Harb Al Aalameya Al Thaneya Men Al A'ala - Blitz: Britain on Fire</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101224500 +0000" channel="entertainment_17">
-    <title lang="en">Baby Animals Down Under - Forest Babies</title>
+  <programme start="20270102234500 +0000" stop="20270103003000 +0000" channel="entertainment_16">
+    <title lang="en">Sayarat Ghairat Al Tarikh - Muscle Cars</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101224500 +0000" stop="20270101233000 +0000" channel="entertainment_17">
-    <title lang="en">Baby Animals Down Under - Island Babies</title>
+  <programme start="20270103003000 +0000" stop="20270103011500 +0000" channel="entertainment_16">
+    <title lang="en">Enqaadh Yukon - Ransacked</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102001500 +0000" channel="entertainment_17">
-    <title lang="en">Asrar Bararie Asia - Monsoon Life</title>
+  <programme start="20270103011500 +0000" stop="20270103020000 +0000" channel="entertainment_16">
+    <title lang="en">Tamthil Hawadeth Al Ta'erat - Continental 31 / London</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102001500 +0000" stop="20270102010000 +0000" channel="entertainment_17">
-    <title lang="en">Asrar Bararie Asia - Young and Wild</title>
+  <programme start="20270103020000 +0000" stop="20270103024500 +0000" channel="entertainment_16">
+    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - High Roads, High Stakes</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="entertainment_17">
-    <title lang="en">Asrar Bararie Asia - Mountain Survivors</title>
+  <programme start="20270103024500 +0000" stop="20270103033000 +0000" channel="entertainment_16">
+    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Marathon Mission</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102024500 +0000" channel="entertainment_17">
-    <title lang="en">Baby Animals Down Under - Outback Babies</title>
+  <programme start="20270103033000 +0000" stop="20270103041500 +0000" channel="entertainment_16">
+    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Test of Mettle</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102024500 +0000" stop="20270102033000 +0000" channel="entertainment_17">
-    <title lang="en">Asrar Bararie Asia - Monsoon Life</title>
+  <programme start="20270103041500 +0000" stop="20270103050000 +0000" channel="entertainment_16">
+    <title lang="en">Fareeq Inqadh Al Toroq Al Jaleedeah - Roadblock Emergency</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102033000 +0000" stop="20270102035500 +0000" channel="entertainment_17">
-    <title lang="en">Mazraet Pol Al Modhhela - Hayfield of Dreams</title>
+  <programme start="20270103050000 +0000" stop="20270103063000 +0000" channel="entertainment_16">
+    <title lang="en">Al Moheet Ma'a David Attenborough</title>
     <category lang="en">Factual</category>
   </programme>
   <programme start="20270102035500 +0000" stop="20270102044500 +0000" channel="entertainment_17">
@@ -1844,36 +1820,28 @@
     <title lang="en">Kawkab Al Zawaahef</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101213500 +0000" stop="20270101222500 +0000" channel="entertainment_18">
-    <title lang="en">Ice Town: Life on the Edge - Good Tracks or Bad</title>
+  <programme start="20270103003000 +0000" stop="20270103011500 +0000" channel="entertainment_17">
+    <title lang="en">Horoub Al Tamaaseeh: Grumeti Ded Mara</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101222500 +0000" stop="20270101231000 +0000" channel="entertainment_18">
-    <title lang="en">Where the Wild Men Are with Ben Fogle - Namibia</title>
+  <programme start="20270103011500 +0000" stop="20270103024500 +0000" channel="entertainment_17">
+    <title lang="en">Boheret Tanganyika: Qalb Afriqia Al Azraq</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101231000 +0000" stop="20270102000000 +0000" channel="entertainment_18">
-    <title lang="en">Animal Impossible - Eels</title>
+  <programme start="20270103024500 +0000" stop="20270103033000 +0000" channel="entertainment_17">
+    <title lang="en">Panda School - The Panda Way</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102004500 +0000" channel="entertainment_18">
-    <title lang="en">Al Hayah Taht Asefr - The New World</title>
+  <programme start="20270103033000 +0000" stop="20270103035500 +0000" channel="entertainment_17">
+    <title lang="en">Mazraet Pol Al Modhhela - Haymakers</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102004500 +0000" stop="20270102014000 +0000" channel="entertainment_18">
-    <title lang="en">Bears about the House - Episode 1</title>
+  <programme start="20270103035500 +0000" stop="20270103044500 +0000" channel="entertainment_17">
+    <title lang="en">A'jaaeb Oroupa Al Bariya - Mountains</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102014000 +0000" stop="20270102023500 +0000" channel="entertainment_18">
-    <title lang="en">Snow Cats and Me - Episode 2</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102023500 +0000" stop="20270102030000 +0000" channel="entertainment_18">
-    <title lang="en">Deadly Dinosaurs - King of the Killers</title>
-    <category lang="en">Factual</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102034500 +0000" channel="entertainment_18">
-    <title lang="en">Coast New Zealand - Christchurch</title>
+  <programme start="20270103044500 +0000" stop="20270103053000 +0000" channel="entertainment_17">
+    <title lang="en">Mosalheen Akhtaa Al Haywanat: Atebaa Al Madina Al Baytaryioun - Vet Peeves</title>
     <category lang="en">Factual</category>
   </programme>
   <programme start="20270102034500 +0000" stop="20270102043000 +0000" channel="entertainment_18">
@@ -1980,29 +1948,37 @@
     <title lang="en">Hurricane Man - Episode 3</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101203000 +0000" stop="20270101230000 +0000" channel="entertainment_19">
-    <title lang="en">World Sport</title>
-    <category lang="en">News</category>
+  <programme start="20270102235000 +0000" stop="20270103004500 +0000" channel="entertainment_18">
+    <title lang="en">Bears about the House - Episode 2</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="entertainment_19">
-    <title lang="en">The Whole Story with Anderson Cooper</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103004500 +0000" stop="20270103013000 +0000" channel="entertainment_18">
+    <title lang="en">Al Hayah Taht Asefr - The New World</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="entertainment_19">
-    <title lang="en">The Source with Kaitlan Collins</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103013000 +0000" stop="20270103022500 +0000" channel="entertainment_18">
+    <title lang="en">Snow Cats and Me - Episode 2</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="entertainment_19">
-    <title lang="en">CNN NewsNight with Abby Phillip</title>
-    <category lang="en">News</category>
+  <programme start="20270103022500 +0000" stop="20270103023500 +0000" channel="entertainment_18">
+    <title lang="en">The Universe: Making of - Episode 3</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="entertainment_19">
-    <title lang="en">Laura Coates Live</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103023500 +0000" stop="20270103030000 +0000" channel="entertainment_18">
+    <title lang="en">Deadly Dinosaurs - Freak or Unique</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="entertainment_19">
-    <title lang="en">The Story Is with Elex Michaelson</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103030000 +0000" stop="20270103034500 +0000" channel="entertainment_18">
+    <title lang="en">Life Below Zero: Canada - Falling Behind</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103034500 +0000" stop="20270103043000 +0000" channel="entertainment_18">
+    <title lang="en">Life Below Zero: Canada - Best Laid Plans</title>
+    <category lang="en">Factual</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103052000 +0000" channel="entertainment_18">
+    <title lang="en">Al Hayah Taht Asefr - The New World</title>
+    <category lang="en">Factual</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="entertainment_19">
     <title lang="en">The Story Is with Elex Michaelson</title>
@@ -2084,96 +2060,20 @@
     <title lang="en">Smerconish</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="entertainment_19">
+    <title lang="en">CNN Newsroom</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101224200 +0000" channel="entertainment_20">
-    <title lang="en">The European Debrief</title>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="entertainment_19">
+    <title lang="en">CNN Newsroom</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270101224200 +0000" stop="20270101230000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="entertainment_19">
+    <title lang="en">CNN Newsroom</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270101231200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270101231200 +0000" stop="20270101233000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270101233000 +0000" stop="20270101234200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270101234200 +0000" stop="20270102000000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102001200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102001200 +0000" stop="20270102003000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102004200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102004200 +0000" stop="20270102010000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102014200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102014200 +0000" stop="20270102020000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102021200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102021200 +0000" stop="20270102023000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102024200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102024200 +0000" stop="20270102030000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102031200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102031200 +0000" stop="20270102033000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102034200 +0000" channel="entertainment_20">
-    <title lang="en">Global Week-End</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102034200 +0000" stop="20270102040000 +0000" channel="entertainment_20">
-    <title lang="en">News</title>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102041200 +0000" channel="entertainment_20">
-    <title lang="en">5 Minutes</title>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="entertainment_19">
+    <title lang="en">CNN Newsroom</title>
     <category lang="en">News</category>
   </programme>
   <programme start="20270102041200 +0000" stop="20270102043000 +0000" channel="entertainment_20">
@@ -2512,37 +2412,113 @@
     <title lang="en">The Ring</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270101213600 +0000" stop="20270101222700 +0000" channel="entertainment_21">
-    <title lang="en">Deadliest Catch - Time And Tide Wait For No Man</title>
-    <category lang="en">Factual</category>
+  <programme start="20270102232900 +0000" stop="20270102233400 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270101222700 +0000" stop="20270101231800 +0000" channel="entertainment_21">
-    <title lang="en">The Last Woodsmen - Fire Line</title>
-    <category lang="en">Factual</category>
+  <programme start="20270102233400 +0000" stop="20270103000000 +0000" channel="entertainment_20">
+    <title lang="en">The Ring</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270101231800 +0000" stop="20270101234800 +0000" channel="entertainment_21">
-    <title lang="en">How Do They Do It? - Wind Turbines, Car Tyres, Mushrooms</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103000000 +0000" stop="20270103001200 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270101234800 +0000" stop="20270102003800 +0000" channel="entertainment_21">
-    <title lang="en">Expedition Unknown - Dillinger's Lost Loot</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103001200 +0000" stop="20270103003000 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270102003800 +0000" stop="20270102012800 +0000" channel="entertainment_21">
-    <title lang="en">Expedition Unknown - The Lost Avenger</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103003000 +0000" stop="20270103003700 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270102012800 +0000" stop="20270102021400 +0000" channel="entertainment_21">
-    <title lang="en">Kindig Customs - It's Alive!!</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103003700 +0000" stop="20270103004900 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20270102021400 +0000" stop="20270102030000 +0000" channel="entertainment_21">
-    <title lang="en">Kindig Customs - Just A Couple Heres And Theres</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103004900 +0000" stop="20270103010000 +0000" channel="entertainment_20">
+    <title lang="en">Made in Europe</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102034600 +0000" channel="entertainment_21">
-    <title lang="en">Treehouse Masters - Nelson Family Treehouse</title>
-    <category lang="en">Factual</category>
+  <programme start="20270103010000 +0000" stop="20270103011200 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103011200 +0000" stop="20270103013000 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103013700 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103013700 +0000" stop="20270103020000 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103021200 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103021200 +0000" stop="20270103023000 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103023800 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103023800 +0000" stop="20270103024900 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103024900 +0000" stop="20270103030000 +0000" channel="entertainment_20">
+    <title lang="en">Made in Europe</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103031200 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103031200 +0000" stop="20270103033000 +0000" channel="entertainment_20">
+    <title lang="en">The Ring</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103033500 +0000" channel="entertainment_20">
+    <title lang="en">Global Week-End</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103033500 +0000" stop="20270103040000 +0000" channel="entertainment_20">
+    <title lang="en">The Ring</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103041200 +0000" channel="entertainment_20">
+    <title lang="en">5 Minutes</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103041200 +0000" stop="20270103043000 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103043800 +0000" channel="entertainment_20">
+    <title lang="en">5 Minutes</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103043800 +0000" stop="20270103044900 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103044900 +0000" stop="20270103050000 +0000" channel="entertainment_20">
+    <title lang="en">Made in Europe</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103051200 +0000" channel="entertainment_20">
+    <title lang="en">5 Minutes</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20270103051200 +0000" stop="20270103053000 +0000" channel="entertainment_20">
+    <title lang="en">News</title>
+    <category lang="en">News</category>
   </programme>
   <programme start="20270102034600 +0000" stop="20270102043200 +0000" channel="entertainment_21">
     <title lang="en">Treehouse Masters - Sunrise Camp Clubhouse</title>
@@ -2644,141 +2620,33 @@
     <title lang="en">How It's Made - Wooden Matches, Tillage Machines, Telescopic Gangways, and Mabe Pearls</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101221100 +0000" stop="20270101222300 +0000" channel="entertainment_22">
-    <title lang="en">The Wild Adventures Of Blinky Bill EP 33 - Blankie Bill</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270102234800 +0000" stop="20270103003800 +0000" channel="entertainment_21">
+    <title lang="en">Diesel Brothers - Snow Job</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101222300 +0000" stop="20270101223500 +0000" channel="entertainment_22">
-    <title lang="en">The Wild Adventures Of Blinky Bill EP 34 - Recycled</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103003800 +0000" stop="20270103012800 +0000" channel="entertainment_21">
+    <title lang="en">Diesel Brothers - Clash Of The Titan</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101223500 +0000" stop="20270101224600 +0000" channel="entertainment_22">
-    <title lang="en">Topo Gigio SS1</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103012800 +0000" stop="20270103021400 +0000" channel="entertainment_21">
+    <title lang="en">Gold Rush: Mine Rescue with Freddy and Juan - A Golden Promise</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101224600 +0000" stop="20270101225800 +0000" channel="entertainment_22">
-    <title lang="en">SONIC BOOM S2 S2</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103021400 +0000" stop="20270103030000 +0000" channel="entertainment_21">
+    <title lang="en">Gold Rush: Mine Rescue with Freddy and Juan - Trommageddon</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101225800 +0000" stop="20270101230900 +0000" channel="entertainment_22">
-    <title lang="en">SONIC BOOM S2 S2</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103030000 +0000" stop="20270103034600 +0000" channel="entertainment_21">
+    <title lang="en">Treehouse Masters - Home Tree Home</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101230900 +0000" stop="20270101231700 +0000" channel="entertainment_22">
-    <title lang="en">FAFA World S1 EP 33</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103034600 +0000" stop="20270103043200 +0000" channel="entertainment_21">
+    <title lang="en">Treehouse Masters - Merry Fishmas!</title>
+    <category lang="en">Factual</category>
   </programme>
-  <programme start="20270101231700 +0000" stop="20270101232500 +0000" channel="entertainment_22">
-    <title lang="en">FAFA World S1 EP 34</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270101232500 +0000" stop="20270101233700 +0000" channel="entertainment_22">
-    <title lang="en">MAYA THE BEE S1 EP 33 - THE GREAT POLLEN ROBBERY</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270101233700 +0000" stop="20270101235000 +0000" channel="entertainment_22">
-    <title lang="en">MAYA THE BEE S1 EP 34 - SHELBY'S DREAM</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270101235000 +0000" stop="20270101235900 +0000" channel="entertainment_22">
-    <title lang="en">THE CHOCOLIX  S1 | E4</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270101235900 +0000" stop="20270102000800 +0000" channel="entertainment_22">
-    <title lang="en">THE CHOCOLIX  S1 | E5</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102000800 +0000" stop="20270102001900 +0000" channel="entertainment_22">
-    <title lang="en">PIRATA AND CAPITANO S2 S2 | E33</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102001900 +0000" stop="20270102003000 +0000" channel="entertainment_22">
-    <title lang="en">PIRATA AND CAPITANO S2 S2 | E34</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102003400 +0000" channel="entertainment_22">
-    <title lang="en">Monskey EP 17 - The Lavamonster</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102003400 +0000" stop="20270102004100 +0000" channel="entertainment_22">
-    <title lang="en">THE POLOS S1 | E17</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102004100 +0000" stop="20270102004700 +0000" channel="entertainment_22">
-    <title lang="en">Blue noses S1 | E12</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102004700 +0000" stop="20270102005200 +0000" channel="entertainment_22">
-    <title lang="en">Blue noses S1 | E13</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102005200 +0000" stop="20270102005700 +0000" channel="entertainment_22">
-    <title lang="en">Tish Tash S1 | E33</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102005700 +0000" stop="20270102010300 +0000" channel="entertainment_22">
-    <title lang="en">Tish Tash S1 | E34</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102010300 +0000" stop="20270102011100 +0000" channel="entertainment_22">
-    <title lang="en">TURBOZAURS  S3 | E17</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102011100 +0000" stop="20270102012300 +0000" channel="entertainment_22">
-    <title lang="en">Story Zoo Adventures - In Space S1 | E10</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102012300 +0000" stop="20270102013700 +0000" channel="entertainment_22">
-    <title lang="en">The Flute</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102013700 +0000" stop="20270102014500 +0000" channel="entertainment_22">
-    <title lang="en">Yeti Tales S4 | E33</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102014500 +0000" stop="20270102015400 +0000" channel="entertainment_22">
-    <title lang="en">Yeti Tales S4 | E34</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102015400 +0000" stop="20270102020100 +0000" channel="entertainment_22">
-    <title lang="en">Ball</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102020100 +0000" stop="20270102020900 +0000" channel="entertainment_22">
-    <title lang="en">Pillow</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102020900 +0000" stop="20270102022000 +0000" channel="entertainment_22">
-    <title lang="en">BUILDER BROTHER DREAM FACTORY S1 S1 | E1</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102022000 +0000" stop="20270102023100 +0000" channel="entertainment_22">
-    <title lang="en">BUILDER BROTHER DREAM FACTORY S1 S1 | E2</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102023100 +0000" stop="20270102024300 +0000" channel="entertainment_22">
-    <title lang="en">TASHI EP 33 - Tashi &amp; Jack</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102024300 +0000" stop="20270102025600 +0000" channel="entertainment_22">
-    <title lang="en">TASHI EP 1 - A Saucy Tale</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102025600 +0000" stop="20270102030800 +0000" channel="entertainment_22">
-    <title lang="en">NILS HOLGERSSON EP 33 - Not Guilty</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102030800 +0000" stop="20270102032100 +0000" channel="entertainment_22">
-    <title lang="en">NILS HOLGERSSON EP 34 - The Exile</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102032100 +0000" stop="20270102034300 +0000" channel="entertainment_22">
-    <title lang="en">Dronix S1 EP 17 - THE CHAMPION</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102034300 +0000" stop="20270102040700 +0000" channel="entertainment_22">
-    <title lang="en">The Woodlies EP 17 - Run for the Hills</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103043200 +0000" stop="20270103051800 +0000" channel="entertainment_21">
+    <title lang="en">Treehouse Masters - Texas-Sized Treehouse</title>
+    <category lang="en">Factual</category>
   </programme>
   <programme start="20270102040700 +0000" stop="20270102041900 +0000" channel="entertainment_22">
     <title lang="en">The Wild Adventures Of Blinky Bill EP 33 - Blankie Bill</title>
@@ -3216,124 +3084,140 @@
     <title lang="en">FAFA World S1 EP 36</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101220500 +0000" stop="20270101223300 +0000" channel="entertainment_23">
-    <title lang="en">Freezers, Radiators, Hair Dryers: The Secrets Of These Appliances That Have Transformed Our Daily Li</title>
+  <programme start="20270102232500 +0000" stop="20270102233700 +0000" channel="entertainment_22">
+    <title lang="en">MAYA THE BEE S1 EP 35 - THE QUEEN'S SCEPTRE</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101223300 +0000" stop="20270101224100 +0000" channel="entertainment_23">
-    <title lang="en">Flora And Lars S1 | E7</title>
+  <programme start="20270102233700 +0000" stop="20270102234900 +0000" channel="entertainment_22">
+    <title lang="en">MAYA THE BEE S1 EP 36 - EDGAR THE FEARLESS</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101224100 +0000" stop="20270101225000 +0000" channel="entertainment_23">
-    <title lang="en">Pipo Pepa and Pop S1 | E7</title>
+  <programme start="20270102234900 +0000" stop="20270102235800 +0000" channel="entertainment_22">
+    <title lang="en">THE CHOCOLIX  S1 | E6</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101225000 +0000" stop="20270101225700 +0000" channel="entertainment_23">
-    <title lang="en">Wolf S1 | E13</title>
+  <programme start="20270102235800 +0000" stop="20270103000800 +0000" channel="entertainment_22">
+    <title lang="en">THE CHOCOLIX  S1 | E7</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101225700 +0000" stop="20270101230500 +0000" channel="entertainment_23">
-    <title lang="en">Wolf S1 | E14</title>
+  <programme start="20270103000800 +0000" stop="20270103001800 +0000" channel="entertainment_22">
+    <title lang="en">PIRATA AND CAPITANO S2 S2 | E35</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101230500 +0000" stop="20270101232000 +0000" channel="entertainment_23">
-    <title lang="en">Bader S2 EP 17 -</title>
+  <programme start="20270103001800 +0000" stop="20270103003000 +0000" channel="entertainment_22">
+    <title lang="en">PIRATA AND CAPITANO S2 S2 | E36</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101232000 +0000" stop="20270101233100 +0000" channel="entertainment_23">
-    <title lang="en">The Wonder Gang S1 | E29</title>
+  <programme start="20270103003000 +0000" stop="20270103003500 +0000" channel="entertainment_22">
+    <title lang="en">Monskey EP 18 - Ted E Bear Origin</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101233100 +0000" stop="20270101234400 +0000" channel="entertainment_23">
-    <title lang="en">The Wonder Gang S1 | E30</title>
+  <programme start="20270103003500 +0000" stop="20270103004200 +0000" channel="entertainment_22">
+    <title lang="en">THE POLOS S1 | E18</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101234400 +0000" stop="20270101235200 +0000" channel="entertainment_23">
-    <title lang="en">Petit S2 EP 3 - Can I choose my own Grandma?</title>
+  <programme start="20270103004200 +0000" stop="20270103004800 +0000" channel="entertainment_22">
+    <title lang="en">Blue noses S1 | E14</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101235200 +0000" stop="20270102000400 +0000" channel="entertainment_23">
-    <title lang="en">Power Players S1 | E15</title>
+  <programme start="20270103004800 +0000" stop="20270103005400 +0000" channel="entertainment_22">
+    <title lang="en">Blue noses S1 | E15</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102000400 +0000" stop="20270102001600 +0000" channel="entertainment_23">
-    <title lang="en">Idefix and the indomitables S1 | E29</title>
+  <programme start="20270103005400 +0000" stop="20270103005900 +0000" channel="entertainment_22">
+    <title lang="en">Tish Tash S1 | E35</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102001600 +0000" stop="20270102002800 +0000" channel="entertainment_23">
-    <title lang="en">Idefix and the indomitables S1 | E30</title>
+  <programme start="20270103005900 +0000" stop="20270103010500 +0000" channel="entertainment_22">
+    <title lang="en">Tish Tash S1 | E36</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102002800 +0000" stop="20270102003900 +0000" channel="entertainment_23">
-    <title lang="en">Builder Brothers Dream Factory S1 | E1</title>
+  <programme start="20270103010500 +0000" stop="20270103011400 +0000" channel="entertainment_22">
+    <title lang="en">TURBOZAURS  S3 | E18</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102003900 +0000" stop="20270102004700 +0000" channel="entertainment_23">
-    <title lang="en">KARATE SHEEP EP 25 - Driving Sheep</title>
+  <programme start="20270103011400 +0000" stop="20270103012600 +0000" channel="entertainment_22">
+    <title lang="en">The Snare Drum</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102004700 +0000" stop="20270102005600 +0000" channel="entertainment_23">
-    <title lang="en">KARATE SHEEP EP 26 - Prickly Present</title>
+  <programme start="20270103012600 +0000" stop="20270103013900 +0000" channel="entertainment_22">
+    <title lang="en">The Clarinet</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102005600 +0000" stop="20270102010800 +0000" channel="entertainment_23">
-    <title lang="en">Atchoo S2 S2 | E15</title>
+  <programme start="20270103013900 +0000" stop="20270103014700 +0000" channel="entertainment_22">
+    <title lang="en">Yeti Tales S4 | E35</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102010800 +0000" stop="20270102013600 +0000" channel="entertainment_23">
-    <title lang="en">Freezers, Radiators, Hair Dryers: The Secrets Of These Appliances That Have Transformed Our Daily Li</title>
+  <programme start="20270103014700 +0000" stop="20270103015600 +0000" channel="entertainment_22">
+    <title lang="en">Yeti Tales S4 | E36</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102013600 +0000" stop="20270102014400 +0000" channel="entertainment_23">
-    <title lang="en">Flora And Lars S1 | E7</title>
+  <programme start="20270103015600 +0000" stop="20270103020300 +0000" channel="entertainment_22">
+    <title lang="en">Shell</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102014400 +0000" stop="20270102015300 +0000" channel="entertainment_23">
-    <title lang="en">Pipo Pepa and Pop S1 | E7</title>
+  <programme start="20270103020300 +0000" stop="20270103021100 +0000" channel="entertainment_22">
+    <title lang="en">Clay</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102015300 +0000" stop="20270102020100 +0000" channel="entertainment_23">
-    <title lang="en">Wolf S1 | E13</title>
+  <programme start="20270103021100 +0000" stop="20270103022200 +0000" channel="entertainment_22">
+    <title lang="en">BUILDER BROTHER DREAM FACTORY S1 S1 | E3</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102020100 +0000" stop="20270102021000 +0000" channel="entertainment_23">
-    <title lang="en">Nina and Olga S1 | E7</title>
+  <programme start="20270103022200 +0000" stop="20270103023400 +0000" channel="entertainment_22">
+    <title lang="en">BUILDER BROTHER DREAM FACTORY S1 S1 | E4</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102021000 +0000" stop="20270102022400 +0000" channel="entertainment_23">
-    <title lang="en">SUPERDINO S1 | E7</title>
+  <programme start="20270103023400 +0000" stop="20270103024600 +0000" channel="entertainment_22">
+    <title lang="en">TASHI EP 2 - The Wishing Tree</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102022400 +0000" stop="20270102023600 +0000" channel="entertainment_23">
-    <title lang="en">PIRATA AND CAPITANO S2 S2</title>
+  <programme start="20270103024600 +0000" stop="20270103025800 +0000" channel="entertainment_22">
+    <title lang="en">TASHI EP 3 - Tashi &amp; the Witch</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102023600 +0000" stop="20270102030600 +0000" channel="entertainment_23">
-    <title lang="en">Hourouf Wa Rousoum S11 EP 7 - Body Parts</title>
+  <programme start="20270103025800 +0000" stop="20270103031100 +0000" channel="entertainment_22">
+    <title lang="en">NILS HOLGERSSON EP 35 - Lost</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102030600 +0000" stop="20270102031900 +0000" channel="entertainment_23">
-    <title lang="en">Chichi Cruiser S1 | E7</title>
+  <programme start="20270103031100 +0000" stop="20270103032300 +0000" channel="entertainment_22">
+    <title lang="en">NILS HOLGERSSON EP 36 - The Treasure Hunt</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102031900 +0000" stop="20270102033100 +0000" channel="entertainment_23">
-    <title lang="en">Addison S1 | E7</title>
+  <programme start="20270103032300 +0000" stop="20270103034600 +0000" channel="entertainment_22">
+    <title lang="en">Dronix S1 EP 18 - 5 HOURS TO GO</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102033100 +0000" stop="20270102034300 +0000" channel="entertainment_23">
-    <title lang="en">Zizi and Hannibal S1 | E7</title>
+  <programme start="20270103034600 +0000" stop="20270103041000 +0000" channel="entertainment_22">
+    <title lang="en">The Woodlies EP 18 - Nutcracker</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102034300 +0000" stop="20270102035600 +0000" channel="entertainment_23">
-    <title lang="en">Fafa S1 EP 7 - Sharing</title>
+  <programme start="20270103041000 +0000" stop="20270103042200 +0000" channel="entertainment_22">
+    <title lang="en">The Wild Adventures Of Blinky Bill EP 35 - The Font of all Knowledge</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102035600 +0000" stop="20270102040300 +0000" channel="entertainment_23">
-    <title lang="en">Reggie Rex S1 | E8</title>
+  <programme start="20270103042200 +0000" stop="20270103043400 +0000" channel="entertainment_22">
+    <title lang="en">The Wild Adventures Of Blinky Bill EP 36 - Blinky´s  Birthday</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102040300 +0000" stop="20270102041200 +0000" channel="entertainment_23">
-    <title lang="en">PAULA &amp; PALS S1 S1</title>
+  <programme start="20270103043400 +0000" stop="20270103044400 +0000" channel="entertainment_22">
+    <title lang="en">Topo Gigio SS1</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103044400 +0000" stop="20270103045600 +0000" channel="entertainment_22">
+    <title lang="en">SONIC BOOM S2 S2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103045600 +0000" stop="20270103050800 +0000" channel="entertainment_22">
+    <title lang="en">SONIC BOOM S2 S2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103050800 +0000" stop="20270103051400 +0000" channel="entertainment_22">
+    <title lang="en">FAFA World S1 EP 35</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103051400 +0000" stop="20270103052300 +0000" channel="entertainment_22">
+    <title lang="en">FAFA World S1 EP 36</title>
     <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102041200 +0000" stop="20270102042000 +0000" channel="entertainment_23">
@@ -3728,64 +3612,116 @@
     <title lang="en">Recycled Paper, Washable Cotton, Apples All Year Round, Ecology Is Science!</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101215900 +0000" stop="20270101230100 +0000" channel="entertainment_24">
-    <title lang="en">Baraem Night Loop EP 7</title>
+  <programme start="20270102233500 +0000" stop="20270102234800 +0000" channel="entertainment_23">
+    <title lang="en">Power Players S1 | E40</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101230100 +0000" stop="20270102000100 +0000" channel="entertainment_24">
-    <title lang="en">Baraem Night Loop EP 7</title>
+  <programme start="20270102234800 +0000" stop="20270103000200 +0000" channel="entertainment_23">
+    <title lang="en">Robin hood S4 | E15</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102000100 +0000" stop="20270102010000 +0000" channel="entertainment_24">
-    <title lang="en">Baraem Night Loop EP 7</title>
+  <programme start="20270103000200 +0000" stop="20270103001200 +0000" channel="entertainment_23">
+    <title lang="en">The Wonder Gang S1 | E32</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020100 +0000" channel="entertainment_24">
-    <title lang="en">Baraem Night Loop EP 7</title>
+  <programme start="20270103001200 +0000" stop="20270103002500 +0000" channel="entertainment_23">
+    <title lang="en">The Wonder Gang S1 | E33</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102020100 +0000" stop="20270102030100 +0000" channel="entertainment_24">
-    <title lang="en">Baraem Night Loop EP 7</title>
+  <programme start="20270103002500 +0000" stop="20270103003400 +0000" channel="entertainment_23">
+    <title lang="en">Flora And Lars S1 | E18</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102030100 +0000" stop="20270102030800 +0000" channel="entertainment_24">
-    <title lang="en">Sarah’s surprise</title>
+  <programme start="20270103003400 +0000" stop="20270103004200 +0000" channel="entertainment_23">
+    <title lang="en">Pipo Pepa and Pop S1 | E18</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102030800 +0000" stop="20270102031600 +0000" channel="entertainment_24">
-    <title lang="en">The front page</title>
+  <programme start="20270103004200 +0000" stop="20270103005000 +0000" channel="entertainment_23">
+    <title lang="en">Wolf S1 | E18</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102031600 +0000" stop="20270102032300 +0000" channel="entertainment_24">
-    <title lang="en">Mini Pet Pals Start School S1 | E9</title>
+  <programme start="20270103005000 +0000" stop="20270103010100 +0000" channel="entertainment_23">
+    <title lang="en">Idefix and The Indomitables S2 | E36</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102032300 +0000" stop="20270102032900 +0000" channel="entertainment_24">
-    <title lang="en">Mini Pet Pals Start School S1 | E10</title>
+  <programme start="20270103010100 +0000" stop="20270103011400 +0000" channel="entertainment_23">
+    <title lang="en">Idefix and The Indomitables S2 | E37</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102032900 +0000" stop="20270102033600 +0000" channel="entertainment_24">
-    <title lang="en">Mini Pet Pals Start School S1 | E11</title>
+  <programme start="20270103011400 +0000" stop="20270103013800 +0000" channel="entertainment_23">
+    <title lang="en">Layton's Detective Agency S1 | E20</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102033600 +0000" stop="20270102034000 +0000" channel="entertainment_24">
-    <title lang="en">I Have A Question S1 | E18</title>
+  <programme start="20270103013800 +0000" stop="20270103014600 +0000" channel="entertainment_23">
+    <title lang="en">KARATE SHEEP EP 6 - Robot Mower Rampage</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102034000 +0000" stop="20270102035300 +0000" channel="entertainment_24">
-    <title lang="en">Fafa S7 | E10</title>
+  <programme start="20270103014600 +0000" stop="20270103015900 +0000" channel="entertainment_23">
+    <title lang="en">Bader S2 EP 8 -</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102035300 +0000" stop="20270102035800 +0000" channel="entertainment_24">
-    <title lang="en">Colourblocks S1 S1</title>
+  <programme start="20270103015900 +0000" stop="20270103020600 +0000" channel="entertainment_23">
+    <title lang="en">Reggie Rex S1 | E20</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102035800 +0000" stop="20270102040400 +0000" channel="entertainment_24">
-    <title lang="en">Colourblocks S1 S1</title>
+  <programme start="20270103020600 +0000" stop="20270103022000 +0000" channel="entertainment_23">
+    <title lang="en">SUPERDINO S1 | E20</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102040400 +0000" stop="20270102041000 +0000" channel="entertainment_24">
-    <title lang="en">Colourblocks S1 S1</title>
+  <programme start="20270103022000 +0000" stop="20270103023200 +0000" channel="entertainment_23">
+    <title lang="en">Addison S2 | E6</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103023200 +0000" stop="20270103024400 +0000" channel="entertainment_23">
+    <title lang="en">Chichi Cruiser S1 | E20</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103024400 +0000" stop="20270103025300 +0000" channel="entertainment_23">
+    <title lang="en">PAULA &amp; PALS S1 S1</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103025300 +0000" stop="20270103030500 +0000" channel="entertainment_23">
+    <title lang="en">PIRATA AND CAPITANO S2 S2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103030500 +0000" stop="20270103033700 +0000" channel="entertainment_23">
+    <title lang="en">Hourouf Wa Rousoum S11 EP 20 - Family Members</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103033700 +0000" stop="20270103035000 +0000" channel="entertainment_23">
+    <title lang="en">Hailey and the Hero Hearts S1 | E1</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103035000 +0000" stop="20270103040400 +0000" channel="entertainment_23">
+    <title lang="en">Fafa S1 EP 20 - Responsibility</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103040400 +0000" stop="20270103041600 +0000" channel="entertainment_23">
+    <title lang="en">Addison S2 | E7</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103041600 +0000" stop="20270103042900 +0000" channel="entertainment_23">
+    <title lang="en">Chichi Cruiser S1 | E21</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103042900 +0000" stop="20270103043700 +0000" channel="entertainment_23">
+    <title lang="en">PAULA &amp; PALS S1 S1</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103043700 +0000" stop="20270103044500 +0000" channel="entertainment_23">
+    <title lang="en">Reggie Rex S1 | E21</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103045900 +0000" channel="entertainment_23">
+    <title lang="en">SUPERDINO S1 | E21</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103045900 +0000" stop="20270103050900 +0000" channel="entertainment_23">
+    <title lang="en">Nina and Olga S1 | E21</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103050900 +0000" stop="20270103052100 +0000" channel="entertainment_23">
+    <title lang="en">PIRATA AND CAPITANO S2 S2</title>
     <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102041000 +0000" stop="20270102042000 +0000" channel="entertainment_24">
@@ -4224,21 +4160,81 @@
     <title lang="en">Baraem Night Loop EP 7</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101214500 +0000" stop="20270101223000 +0000" channel="entertainment_25">
-    <title lang="en">Ninjago: Dragons Rising</title>
-    <category lang="en">Kids</category>
+  <programme start="20270102235900 +0000" stop="20270103005900 +0000" channel="entertainment_24">
+    <title lang="en">Baraem Night Loop EP 7</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270102000000 +0000" channel="entertainment_25">
-    <title lang="en">Craig of the Creek</title>
-    <category lang="en">Kids</category>
+  <programme start="20270103005900 +0000" stop="20270103020000 +0000" channel="entertainment_24">
+    <title lang="en">Baraem Night Loop EP 7</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102013000 +0000" channel="entertainment_25">
-    <title lang="en">Uncle Grandpa</title>
-    <category lang="en">Kids</category>
+  <programme start="20270103020000 +0000" stop="20270103025900 +0000" channel="entertainment_24">
+    <title lang="en">Baraem Night Loop EP 7</title>
+    <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102030000 +0000" channel="entertainment_25">
-    <title lang="en">The Powerpuff Girls</title>
-    <category lang="en">Kids</category>
+  <programme start="20270103025900 +0000" stop="20270103031200 +0000" channel="entertainment_24">
+    <title lang="en">Daniel Tigers Neighborhood S5 S5 | E28</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103031200 +0000" stop="20270103032600 +0000" channel="entertainment_24">
+    <title lang="en">Daniel Tigers Neighborhood S5 S5 | E29</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103032600 +0000" stop="20270103033300 +0000" channel="entertainment_24">
+    <title lang="en">The Wee Littles S1 S1 | E5</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103033300 +0000" stop="20270103033900 +0000" channel="entertainment_24">
+    <title lang="en">The Wee Littles S1 S1 | E6</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103033900 +0000" stop="20270103034300 +0000" channel="entertainment_24">
+    <title lang="en">I Have A Question S1 | E25</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103034300 +0000" stop="20270103035500 +0000" channel="entertainment_24">
+    <title lang="en">Fafa S7 | E15</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103035500 +0000" stop="20270103040300 +0000" channel="entertainment_24">
+    <title lang="en">Dino Disaster</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103040300 +0000" stop="20270103041100 +0000" channel="entertainment_24">
+    <title lang="en">Making a Splash</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103041100 +0000" stop="20270103041600 +0000" channel="entertainment_24">
+    <title lang="en">Babies and the Bear S5 S5</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103041600 +0000" stop="20270103042200 +0000" channel="entertainment_24">
+    <title lang="en">Babies and the Bear S5 S5</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103042200 +0000" stop="20270103043500 +0000" channel="entertainment_24">
+    <title lang="en">Cosmicrew S1 | E22</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103043500 +0000" stop="20270103044900 +0000" channel="entertainment_24">
+    <title lang="en">Cosmicrew S1 | E23</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103044900 +0000" stop="20270103045500 +0000" channel="entertainment_24">
+    <title lang="en">Colourblocks S1 S1</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103045500 +0000" stop="20270103050100 +0000" channel="entertainment_24">
+    <title lang="en">Colourblocks S1 S1</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103050100 +0000" stop="20270103051400 +0000" channel="entertainment_24">
+    <title lang="en">Cosmicrew S1 | E24</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103051400 +0000" stop="20270103052800 +0000" channel="entertainment_24">
+    <title lang="en">Cosmicrew S1 | E25</title>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102043000 +0000" channel="entertainment_25">
     <title lang="en">The Amazing World of Gumball</title>
@@ -4308,20 +4304,20 @@
     <title lang="en">Craig of the Creek</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="entertainment_26">
+  <programme start="20270103000000 +0000" stop="20270103013000 +0000" channel="entertainment_25">
+    <title lang="en">Uncle Grandpa</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103030000 +0000" channel="entertainment_25">
+    <title lang="en">The Powerpuff Girls</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103043000 +0000" channel="entertainment_25">
     <title lang="en">The Amazing World of Gumball</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="entertainment_26">
-    <title lang="en">We Bare Bears</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="entertainment_26">
-    <title lang="en">Ben 10 (S1)</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="entertainment_26">
-    <title lang="en">Ben 10 (S1)</title>
+  <programme start="20270103043000 +0000" stop="20270103060000 +0000" channel="entertainment_25">
+    <title lang="en">We Baby Bears</title>
     <category lang="en">Kids</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="entertainment_26">
@@ -4376,68 +4372,28 @@
     <title lang="en">Uncle Grandpa</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101222000 +0000" stop="20270101224000 +0000" channel="entertainment_27">
-    <title lang="en">Phineas and Ferb - Candace Suit, The/ Agent T (For Teen)</title>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="entertainment_26">
+    <title lang="en">Adventure Time (S1)</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101224000 +0000" stop="20270101230500 +0000" channel="entertainment_27">
-    <title lang="en">Phineas and Ferb - Haberdasher, The/ Out of Character</title>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="entertainment_26">
+    <title lang="en">We Bare Bears</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101230500 +0000" stop="20270101232500 +0000" channel="entertainment_27">
-    <title lang="en">Big City Greens - Squashed!</title>
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="entertainment_26">
+    <title lang="en">Ben 10 (S1)</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101232500 +0000" stop="20270101235000 +0000" channel="entertainment_27">
-    <title lang="en">Big City Greens - Boss Life/ Papaganda</title>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="entertainment_26">
+    <title lang="en">Roll No 21</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101235000 +0000" stop="20270102001000 +0000" channel="entertainment_27">
-    <title lang="en">Big City Greens - Little Buddy/Zen Garden</title>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="entertainment_26">
+    <title lang="en">The Powerpuff Girls</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102001000 +0000" stop="20270102003500 +0000" channel="entertainment_27">
-    <title lang="en">Hamster and Gretel - Gentlemen Prefer Fronds/ Sock It to Me, Bailey!</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102003500 +0000" stop="20270102005500 +0000" channel="entertainment_27">
-    <title lang="en">Hamster and Gretel - No Powers Day/ Everybody Loves Main Computer</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102005500 +0000" stop="20270102012000 +0000" channel="entertainment_27">
-    <title lang="en">Phineas and Ferb - Rollercoaster/ Candace Loses Her Head</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102012000 +0000" stop="20270102014000 +0000" channel="entertainment_27">
-    <title lang="en">Phineas and Ferb - Fast and the Phineas, The/ Lawn Gnome Beach Party of Terror!</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102014000 +0000" stop="20270102020500 +0000" channel="entertainment_27">
-    <title lang="en">Phineas and Ferb - Magnificent Few, The/ S'winter</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102020500 +0000" stop="20270102022500 +0000" channel="entertainment_27">
-    <title lang="en">Hamster and Gretel - Exclamation Strikes Back - Part I/ Exclamation Strikes Back - Part II</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102022500 +0000" stop="20270102024500 +0000" channel="entertainment_27">
-    <title lang="en">Hamster and Gretel - Hakuna Ma Kevin/ The Great American Telenovela</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102024500 +0000" stop="20270102030500 +0000" channel="entertainment_27">
-    <title lang="en">Hamster and Gretel - Lair Necessities/ Tobor or Not Tobor</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102030500 +0000" stop="20270102033000 +0000" channel="entertainment_27">
-    <title lang="en">Big City Greens - Breaking News/ Cyberbullies</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102035000 +0000" channel="entertainment_27">
-    <title lang="en">Big City Greens - Tilly Tour/ Dinner Party</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102035000 +0000" stop="20270102040000 +0000" channel="entertainment_27">
-    <title lang="en">Big City Greens - Homeward Hound</title>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="entertainment_26">
+    <title lang="en">Regular Show (S1)</title>
     <category lang="en">Kids</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102042000 +0000" channel="entertainment_27">
@@ -4636,100 +4592,72 @@
     <title lang="en">Big City Greens - No Service/Takened</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101221500 +0000" stop="20270101222500 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Queens</title>
+  <programme start="20270102232500 +0000" stop="20270102235000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Green Greens/Truce Bomb</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101222500 +0000" stop="20270101225000 +0000" channel="entertainment_28">
-    <title lang="en">Mickey Mouse Clubhouse - The Big Acorn Hunt</title>
+  <programme start="20270102235000 +0000" stop="20270103001000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Trivia Night/Big Trouble</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101225000 +0000" stop="20270101231500 +0000" channel="entertainment_28">
-    <title lang="en">Mickey Mouse Clubhouse - The Candy Cottage</title>
+  <programme start="20270103001000 +0000" stop="20270103003500 +0000" channel="entertainment_27">
+    <title lang="en">Hamster and Gretel - Gretel Keeps It Reel/ Squeaky Friday</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101231500 +0000" stop="20270101233500 +0000" channel="entertainment_28">
-    <title lang="en">SuperKitties - Bistro Bungle/ Zoomie Ball</title>
+  <programme start="20270103003500 +0000" stop="20270103005500 +0000" channel="entertainment_27">
+    <title lang="en">Hamster and Gretel - Gran Slam/ The Art of Deception</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101233500 +0000" stop="20270101235500 +0000" channel="entertainment_28">
-    <title lang="en">SuperKitties - Boat Ride Ruckus/ Favorite Fishy Cake</title>
+  <programme start="20270103005500 +0000" stop="20270103012000 +0000" channel="entertainment_27">
+    <title lang="en">Phineas and Ferb - Are You My Mummy?/ Flop Starz</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101235500 +0000" stop="20270102001500 +0000" channel="entertainment_28">
-    <title lang="en">SuperKitties - Bone Bandit/ Cheesy Chase</title>
+  <programme start="20270103012000 +0000" stop="20270103014000 +0000" channel="entertainment_27">
+    <title lang="en">Phineas and Ferb - Raging Bully/ Lights, Candace, Action!</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102001500 +0000" stop="20270102003000 +0000" channel="entertainment_28">
-    <title lang="en">SuperKitties - Howl-O-Ween Charm Pt 2</title>
+  <programme start="20270103014000 +0000" stop="20270103020500 +0000" channel="entertainment_27">
+    <title lang="en">Phineas and Ferb - Get That Bigfoot Outa My Face!/ Tree to Get Ready</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102003000 +0000" stop="20270102005000 +0000" channel="entertainment_28">
-    <title lang="en">Spidey and His Amazing Friends - Zola's Novel Idea/ Greatest Hits</title>
+  <programme start="20270103020500 +0000" stop="20270103022500 +0000" channel="entertainment_27">
+    <title lang="en">Hamster and Gretel - Lair Necessities/ Tobor or Not Tobor</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102005000 +0000" stop="20270102011500 +0000" channel="entertainment_28">
-    <title lang="en">Spidey and His Amazing Friends - Voyage to Spider Island/ Superhero Soak</title>
+  <programme start="20270103022500 +0000" stop="20270103024500 +0000" channel="entertainment_27">
+    <title lang="en">Hamster and Gretel - Evil Upheaval/ Ay, Ay, A.I.</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102011500 +0000" stop="20270102014500 +0000" channel="entertainment_28">
-    <title lang="en">Spidey and His Amazing Friends - A Very Symbie Christmas/ Squirrel Girl's Arctic Adventure</title>
+  <programme start="20270103024500 +0000" stop="20270103030500 +0000" channel="entertainment_27">
+    <title lang="en">Hamster and Gretel - Stress Brawl/ I Love Luchie</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102014500 +0000" stop="20270102020500 +0000" channel="entertainment_28">
-    <title lang="en">RoboGobo - Yarn Ball Blitz/ Wild Side Swap</title>
+  <programme start="20270103030500 +0000" stop="20270103033000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Big Deal/ Forbidden Feline</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102020500 +0000" stop="20270102023000 +0000" channel="entertainment_28">
-    <title lang="en">RoboGobo - Water Wheel Steal, The/ We Got the Tweet</title>
+  <programme start="20270103033000 +0000" stop="20270103035000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Coffee Quest/ Phoenix Rises</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102025500 +0000" channel="entertainment_28">
-    <title lang="en">RoboGobo - Turtle-Y Safe/ Bridge Over Flooded Water</title>
+  <programme start="20270103035000 +0000" stop="20270103040000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Pie Hard</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102025500 +0000" stop="20270102030000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Family Meeting</title>
+  <programme start="20270103040000 +0000" stop="20270103042000 +0000" channel="entertainment_27">
+    <title lang="en">Kiff - Principal Helen/ Dial B for Butt</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102030500 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Smoochy Kiss</title>
+  <programme start="20270103042000 +0000" stop="20270103044500 +0000" channel="entertainment_27">
+    <title lang="en">Kiff - Fun Uncle Pat/ Kiff Escape!</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102030500 +0000" stop="20270102031000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Surprise</title>
+  <programme start="20270103044500 +0000" stop="20270103051000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Quiet Please/ Chipwrecked</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102031000 +0000" stop="20270102032000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Ghostbasket</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102032000 +0000" stop="20270102032500 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Slide</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102032500 +0000" stop="20270102033000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Dragon</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102034000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - TV Shop</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102034000 +0000" stop="20270102034500 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - The Decider</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102034500 +0000" stop="20270102035500 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Wild Girls</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102035500 +0000" stop="20270102040000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Show and Tell</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102041000 +0000" channel="entertainment_28">
-    <title lang="en">Bluey - Relax</title>
+  <programme start="20270103051000 +0000" stop="20270103053000 +0000" channel="entertainment_27">
+    <title lang="en">Big City Greens - Chipocalypse Now</title>
     <category lang="en">Kids</category>
   </programme>
   <programme start="20270102041000 +0000" stop="20270102043500 +0000" channel="entertainment_28">
@@ -4992,416 +4920,96 @@
     <title lang="en">SuperKitties - Bossy Birdy/ Brightest Night</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101221800 +0000" stop="20270101222200 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Dream and Smile</title>
+  <programme start="20270102233500 +0000" stop="20270102235500 +0000" channel="entertainment_28">
+    <title lang="en">SuperKitties - Brand New Bestie/ Cat-O-Flauge Kitty</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101222200 +0000" stop="20270101222600 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time to Unwind</title>
+  <programme start="20270102235500 +0000" stop="20270103001500 +0000" channel="entertainment_28">
+    <title lang="en">SuperKitties - Bubble Bathin' Burbles/ Favorite - Favorites</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101222600 +0000" stop="20270101222900 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sleep and Dream</title>
+  <programme start="20270103001500 +0000" stop="20270103003000 +0000" channel="entertainment_28">
+    <title lang="en">SuperKitties - Howl-O-Ween Charm Pt 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101222900 +0000" stop="20270101223300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Lay Your Head</title>
+  <programme start="20270103003000 +0000" stop="20270103005000 +0000" channel="entertainment_28">
+    <title lang="en">Spidey and His Amazing Friends - Tricky Tricky Trapster/ Tractor Beam Trouble</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101223300 +0000" stop="20270101223700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sleepy Time</title>
+  <programme start="20270103005000 +0000" stop="20270103011500 +0000" channel="entertainment_28">
+    <title lang="en">Spidey and His Amazing Friends - Tree Trouble/ Stuck in Space</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101223700 +0000" stop="20270101224000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Full Moon</title>
+  <programme start="20270103011500 +0000" stop="20270103014500 +0000" channel="entertainment_28">
+    <title lang="en">Spidey and His Amazing Friends - Tree House Takeover/ Incredible Shrinking Zola, The</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101224000 +0000" stop="20270101224300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Twinkling Stars</title>
+  <programme start="20270103014500 +0000" stop="20270103020500 +0000" channel="entertainment_28">
+    <title lang="en">RoboGobo - Turbo Trash Take-Off/Mönkey Sheep Mönkey Do</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101224300 +0000" stop="20270101224700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time for Bed 2</title>
+  <programme start="20270103020500 +0000" stop="20270103023000 +0000" channel="entertainment_28">
+    <title lang="en">RoboGobo - Team Robo Raccoon/ Metropep City</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101224700 +0000" stop="20270101225000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Relaxing Time 2</title>
+  <programme start="20270103023000 +0000" stop="20270103025500 +0000" channel="entertainment_28">
+    <title lang="en">RoboGobo - Sparkle in the Dark, A/ Towering Inflato, The</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101225000 +0000" stop="20270101225300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time to Dream 2</title>
+  <programme start="20270103025500 +0000" stop="20270103030000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Stickbird</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101225300 +0000" stop="20270101225700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Tranquil Time 2</title>
+  <programme start="20270103030000 +0000" stop="20270103030500 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Exercise</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101225700 +0000" stop="20270101230100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Take a Break 2</title>
+  <programme start="20270103030500 +0000" stop="20270103031000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Puppets</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101230100 +0000" stop="20270101230400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Starry Night 2</title>
+  <programme start="20270103031000 +0000" stop="20270103032000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Stories</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101230400 +0000" stop="20270101230800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - After Hours 2</title>
+  <programme start="20270103032000 +0000" stop="20270103032500 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Musical Statues</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101230800 +0000" stop="20270101231100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nightfall 2</title>
+  <programme start="20270103032500 +0000" stop="20270103033000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Cubby</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101231100 +0000" stop="20270101231500 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nap Time 2</title>
+  <programme start="20270103033000 +0000" stop="20270103034000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Space</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101231500 +0000" stop="20270101231900 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Chill Out 2</title>
+  <programme start="20270103034000 +0000" stop="20270103034500 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Granny Mobile</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101231900 +0000" stop="20270101232200 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Time for Bed</title>
+  <programme start="20270103034500 +0000" stop="20270103035500 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Tradies</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101232200 +0000" stop="20270101232500 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Relaxing Time</title>
+  <programme start="20270103035500 +0000" stop="20270103040000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Onesies</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101232500 +0000" stop="20270101232800 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Tranquil Time</title>
+  <programme start="20270103040000 +0000" stop="20270103041000 +0000" channel="entertainment_28">
+    <title lang="en">Bluey - Turtle Boy</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101232800 +0000" stop="20270101233100 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - After Hours</title>
+  <programme start="20270103041000 +0000" stop="20270103043500 +0000" channel="entertainment_28">
+    <title lang="en">Spidey and His Amazing Friends - Treasure of Billie the Pirate, The/ Big City, Little Landshark</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101233100 +0000" stop="20270101233400 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Chill Out</title>
+  <programme start="20270103043500 +0000" stop="20270103050000 +0000" channel="entertainment_28">
+    <title lang="en">Spidey and His Amazing Friends - Too Many Zolas/ Electro's Glow Show</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101233400 +0000" stop="20270101233700 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Sunset</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101233700 +0000" stop="20270101234000 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Let's Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101234000 +0000" stop="20270101234300 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - After Dusk</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101234300 +0000" stop="20270101234600 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Take it Easy</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101234600 +0000" stop="20270101234900 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Pillow Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101234900 +0000" stop="20270101235200 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Relaxing Journey</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101235200 +0000" stop="20270101235500 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Time Out</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101235500 +0000" stop="20270101235800 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Time to Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270101235800 +0000" stop="20270102000100 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Lay Your Head</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102000100 +0000" stop="20270102000400 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Take a Break</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102000400 +0000" stop="20270102000700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time for Bed 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102000700 +0000" stop="20270102001100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Relaxing Time 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102001100 +0000" stop="20270102001500 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time to Dream 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102001500 +0000" stop="20270102001900 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Tranquil Time 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102001900 +0000" stop="20270102002200 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Take a Break 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102002200 +0000" stop="20270102002600 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Starry Night 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102002600 +0000" stop="20270102003000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - After Hours 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102003300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nightfall 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102003300 +0000" stop="20270102003700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nap Time 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102003700 +0000" stop="20270102004000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Chill Out 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102004000 +0000" stop="20270102004400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sunset</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102004400 +0000" stop="20270102004800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Luminous Night</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102004800 +0000" stop="20270102005100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Let's Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102005100 +0000" stop="20270102005400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Over the Moon</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102005400 +0000" stop="20270102005800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Reach for the Stars</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102005800 +0000" stop="20270102010100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - After Dusk</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102010100 +0000" stop="20270102010500 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Take it Easy</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102010500 +0000" stop="20270102010900 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Pillow Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102010900 +0000" stop="20270102011300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Bright Moon</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102011300 +0000" stop="20270102011700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Relaxing Journey</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102011700 +0000" stop="20270102012100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sleep with a Smile</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102012100 +0000" stop="20270102012400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Twilight Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102012400 +0000" stop="20270102012900 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time Out</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102012900 +0000" stop="20270102013300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Dream and Smile</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102013300 +0000" stop="20270102013700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time to Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102013700 +0000" stop="20270102014000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sleep and Dream</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102014000 +0000" stop="20270102014400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Lay Your Head</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102014400 +0000" stop="20270102014700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sleepy Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102014700 +0000" stop="20270102015100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Full Moon</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102015100 +0000" stop="20270102015400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Twinkling Stars</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102015400 +0000" stop="20270102015700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time for Bed 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102015700 +0000" stop="20270102020100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Relaxing Time 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102020100 +0000" stop="20270102020400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time to Dream 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102020400 +0000" stop="20270102020800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Tranquil Time 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102020800 +0000" stop="20270102021200 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Take a Break 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102021200 +0000" stop="20270102021500 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Starry Night 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102021500 +0000" stop="20270102021800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - After Hours 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102021800 +0000" stop="20270102022200 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nightfall 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102022200 +0000" stop="20270102022600 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nap Time 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102022600 +0000" stop="20270102023000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Chill Out 2</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102023300 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Time for Bed</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102023300 +0000" stop="20270102023600 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Relaxing Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102023600 +0000" stop="20270102023900 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Tranquil Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102023900 +0000" stop="20270102024200 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - After Hours</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102024200 +0000" stop="20270102024500 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Chill Out</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102024500 +0000" stop="20270102024800 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Sunset</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102024800 +0000" stop="20270102025100 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Let's Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102025100 +0000" stop="20270102025400 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - After Dusk</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102025400 +0000" stop="20270102025700 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Take it Easy</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102025700 +0000" stop="20270102030000 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Pillow Time</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102030300 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Relaxing Journey</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102030300 +0000" stop="20270102030600 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Time Out</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102030600 +0000" stop="20270102030900 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Time to Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102030900 +0000" stop="20270102031200 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Lay Your Head</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102031200 +0000" stop="20270102031500 +0000" channel="entertainment_29">
-    <title lang="en">Kiku at the Home - Take a Break</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102031500 +0000" stop="20270102031800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time for Bed 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102031800 +0000" stop="20270102032200 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Relaxing Time 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102032200 +0000" stop="20270102032600 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Time to Dream 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102032600 +0000" stop="20270102033000 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Tranquil Time 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102033300 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Take a Break 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102033300 +0000" stop="20270102033700 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Starry Night 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102033700 +0000" stop="20270102034100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - After Hours 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102034100 +0000" stop="20270102034400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nightfall 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102034400 +0000" stop="20270102034800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Nap Time 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102034800 +0000" stop="20270102035100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Chill Out 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102035100 +0000" stop="20270102035400 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Sunset</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102035400 +0000" stop="20270102035800 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Luminous Night</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102035800 +0000" stop="20270102040100 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Let's Unwind</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102040100 +0000" stop="20270102040500 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Over the Moon</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102040500 +0000" stop="20270102040900 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - Reach for the Stars</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20270102040900 +0000" stop="20270102041200 +0000" channel="entertainment_29">
-    <title lang="en">Close your Eyes - After Dusk</title>
+  <programme start="20270103050000 +0000" stop="20270103052500 +0000" channel="entertainment_28">
+    <title lang="en">Mickey Mouse Clubhouse - The Twelve Pies of Christmas</title>
     <category lang="en">Kids</category>
   </programme>
   <programme start="20270102041200 +0000" stop="20270102041600 +0000" channel="entertainment_29">
@@ -6472,136 +6080,408 @@
     <title lang="en">Kiku at the Home - Tranquil Time</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101222000 +0000" stop="20270101223000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Answers</title>
+  <programme start="20270102232300 +0000" stop="20270102232600 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - After Hours</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101224000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Garbage Room</title>
+  <programme start="20270102232600 +0000" stop="20270102232900 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Chill Out</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101224000 +0000" stop="20270101225500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - FilmMakers</title>
+  <programme start="20270102232900 +0000" stop="20270102233200 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Sunset</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101225500 +0000" stop="20270101230500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Peyami's List</title>
+  <programme start="20270102233200 +0000" stop="20270102233500 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Let's Unwind</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101230500 +0000" stop="20270101231500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Food Wars</title>
+  <programme start="20270102233500 +0000" stop="20270102233800 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - After Dusk</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101231500 +0000" stop="20270101232500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - The Mall Far Far Away</title>
+  <programme start="20270102233800 +0000" stop="20270102234100 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Take it Easy</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101232500 +0000" stop="20270101234000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Broken TV</title>
+  <programme start="20270102234100 +0000" stop="20270102234400 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Pillow Time</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101234000 +0000" stop="20270101235000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Alone and Furious</title>
+  <programme start="20270102234400 +0000" stop="20270102234700 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Relaxing Journey</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270101235000 +0000" stop="20270102000000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Goldenday</title>
+  <programme start="20270102234700 +0000" stop="20270102235000 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Time Out</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102001500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Housework</title>
+  <programme start="20270102235000 +0000" stop="20270102235300 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Time to Unwind</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102001500 +0000" stop="20270102002500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Super Joystick</title>
+  <programme start="20270102235300 +0000" stop="20270102235600 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Lay Your Head</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102002500 +0000" stop="20270102004000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Dads Are Competing</title>
+  <programme start="20270102235600 +0000" stop="20270102235900 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Take a Break</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102004000 +0000" stop="20270102005000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Raiders Of The Lost Bone</title>
+  <programme start="20270102235900 +0000" stop="20270103000200 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Time for Bed</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102005000 +0000" stop="20270102010500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - There's Someone Inside Me</title>
+  <programme start="20270103000200 +0000" stop="20270103000600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Relaxing Time 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102010500 +0000" stop="20270102011500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Necati The Bug</title>
+  <programme start="20270103000600 +0000" stop="20270103001000 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time to Dream 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102011500 +0000" stop="20270102012500 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Chicks on The Loose</title>
+  <programme start="20270103001000 +0000" stop="20270103001300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Tranquil Time 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102012500 +0000" stop="20270102014000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Origami</title>
+  <programme start="20270103001300 +0000" stop="20270103001700 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Take a Break 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102014000 +0000" stop="20270102015000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - April's Fool</title>
+  <programme start="20270103001700 +0000" stop="20270103002100 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Starry Night 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102015000 +0000" stop="20270102020000 +0000" channel="entertainment_30">
-    <title lang="en">King Şakir - Pottery Is Broken</title>
+  <programme start="20270103002100 +0000" stop="20270103002400 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - After Hours 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102021000 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Augmented Bear</title>
+  <programme start="20270103002400 +0000" stop="20270103002800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Nightfall 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102021000 +0000" stop="20270102021500 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Lemmings Under Pressure</title>
+  <programme start="20270103002800 +0000" stop="20270103003100 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Nap Time 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102021500 +0000" stop="20270102022000 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Sniffer Sniffler Raccoon</title>
+  <programme start="20270103003100 +0000" stop="20270103003500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Chill Out 1</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102022000 +0000" stop="20270102023000 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Transformational Bear</title>
+  <programme start="20270103003500 +0000" stop="20270103003800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sunset</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102023500 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Shaken-Up Bear</title>
+  <programme start="20270103003800 +0000" stop="20270103004200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Luminous Night</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102023500 +0000" stop="20270102024500 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Pinata Party</title>
+  <programme start="20270103004200 +0000" stop="20270103004500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Let's Unwind</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102024500 +0000" stop="20270102025000 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Bear Game</title>
+  <programme start="20270103004500 +0000" stop="20270103004800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Over the Moon</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102025000 +0000" stop="20270102030000 +0000" channel="entertainment_30">
-    <title lang="en">Grizzy and the Lemmings - Ranger Lemming</title>
+  <programme start="20270103004800 +0000" stop="20270103005200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Reach for the Stars</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102031000 +0000" channel="entertainment_30">
-    <title lang="en">Mr Bean Animated - Jumping Bean</title>
+  <programme start="20270103005200 +0000" stop="20270103005600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - After Dusk</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102031000 +0000" stop="20270102032000 +0000" channel="entertainment_30">
-    <title lang="en">Mr Bean Animated - Cat Chaos</title>
+  <programme start="20270103005600 +0000" stop="20270103010000 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Take it Easy</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102032000 +0000" stop="20270102033000 +0000" channel="entertainment_30">
-    <title lang="en">Mr Bean Animated - Stick It</title>
+  <programme start="20270103010000 +0000" stop="20270103010400 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Pillow Time</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102033000 +0000" stop="20270102034500 +0000" channel="entertainment_30">
-    <title lang="en">Mr Bean Animated - Bean at the Museum</title>
+  <programme start="20270103010400 +0000" stop="20270103010700 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Bright Moon</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102034500 +0000" stop="20270102035500 +0000" channel="entertainment_30">
-    <title lang="en">Mr Bean Animated - A Car for Irma</title>
+  <programme start="20270103010700 +0000" stop="20270103011100 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Relaxing Journey</title>
     <category lang="en">Kids</category>
   </programme>
-  <programme start="20270102035500 +0000" stop="20270102041500 +0000" channel="entertainment_30">
-    <title lang="en">Be Cool, Scooby-Doo! - Gremlin on a Plane</title>
+  <programme start="20270103011100 +0000" stop="20270103011500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sleep with a Smile</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103011500 +0000" stop="20270103011800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Twilight Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103011800 +0000" stop="20270103012300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time Out</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103012300 +0000" stop="20270103012700 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Dream and Smile</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103012700 +0000" stop="20270103013100 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time to Unwind</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103013100 +0000" stop="20270103013500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sleep and Dream</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103013500 +0000" stop="20270103013800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Lay Your Head</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103013800 +0000" stop="20270103014200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sleepy Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103014200 +0000" stop="20270103014500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Full Moon</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103014500 +0000" stop="20270103014900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Twinkling Stars</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103014900 +0000" stop="20270103015200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time for Bed 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103015200 +0000" stop="20270103015600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Relaxing Time 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103015600 +0000" stop="20270103015900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time to Dream 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103015900 +0000" stop="20270103020300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Tranquil Time 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103020300 +0000" stop="20270103020600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Take a Break 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103020600 +0000" stop="20270103021000 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Starry Night 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103021000 +0000" stop="20270103021300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - After Hours 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103021300 +0000" stop="20270103021600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Nightfall 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103021600 +0000" stop="20270103022000 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Nap Time 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103022000 +0000" stop="20270103022400 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Chill Out 2</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103022400 +0000" stop="20270103022700 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time for Bed 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103022700 +0000" stop="20270103023000 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Relaxing Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103023400 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Tranquil Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103023400 +0000" stop="20270103023700 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - After Hours</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103023700 +0000" stop="20270103024000 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Chill Out</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103024000 +0000" stop="20270103024300 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Sunset</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103024300 +0000" stop="20270103024600 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Let's Unwind</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103024600 +0000" stop="20270103024900 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - After Dusk</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103024900 +0000" stop="20270103025200 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Take it Easy</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103025200 +0000" stop="20270103025500 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Pillow Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103025500 +0000" stop="20270103025800 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Relaxing Journey</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103025800 +0000" stop="20270103030100 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Time Out</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103030100 +0000" stop="20270103030400 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Time to Unwind</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103030400 +0000" stop="20270103030700 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Lay Your Head</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103030700 +0000" stop="20270103031000 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Take a Break</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103031000 +0000" stop="20270103031300 +0000" channel="entertainment_29">
+    <title lang="en">Kiku at the Home - Time for Bed</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103031300 +0000" stop="20270103031600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Relaxing Time 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103031600 +0000" stop="20270103032000 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time to Dream 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103032000 +0000" stop="20270103032400 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Tranquil Time 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103032400 +0000" stop="20270103032800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Take a Break 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103032800 +0000" stop="20270103033200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Starry Night 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103033200 +0000" stop="20270103033500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - After Hours 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103033500 +0000" stop="20270103033900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Nightfall 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103033900 +0000" stop="20270103034200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Nap Time 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103034200 +0000" stop="20270103034500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Chill Out 1</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103034500 +0000" stop="20270103034900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sunset</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103034900 +0000" stop="20270103035300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Luminous Night</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103035300 +0000" stop="20270103035600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Let's Unwind</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103035600 +0000" stop="20270103035900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Over the Moon</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103035900 +0000" stop="20270103040300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Reach for the Stars</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103040300 +0000" stop="20270103040700 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - After Dusk</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103040700 +0000" stop="20270103041100 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Take it Easy</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103041100 +0000" stop="20270103041400 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Pillow Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103041400 +0000" stop="20270103041800 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Bright Moon</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103041800 +0000" stop="20270103042200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Relaxing Journey</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103042200 +0000" stop="20270103042600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sleep with a Smile</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103042600 +0000" stop="20270103042900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Twilight Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103042900 +0000" stop="20270103043400 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time Out</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103043400 +0000" stop="20270103043900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Time to Unwind</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103043900 +0000" stop="20270103044200 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sleep and Dream</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103044200 +0000" stop="20270103044500 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Lay Your Head</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103044900 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Sleepy Time</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103044900 +0000" stop="20270103045300 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Full Moon</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103045300 +0000" stop="20270103045600 +0000" channel="entertainment_29">
+    <title lang="en">Close your Eyes - Twinkling Stars</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103045600 +0000" stop="20270103050000 +0000" channel="entertainment_29">
+    <title lang="en">The Tiny Bunch - Giraffe's Sore Throat</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103050300 +0000" channel="entertainment_29">
+    <title lang="en">The Tiny Bunch - Don’t Wake Elephant</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103050300 +0000" stop="20270103050700 +0000" channel="entertainment_29">
+    <title lang="en">The Tiny Bunch - Magic Tricks</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103050700 +0000" stop="20270103051300 +0000" channel="entertainment_29">
+    <title lang="en">Billy Bam Bam - Kangaroos</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103051300 +0000" stop="20270103051900 +0000" channel="entertainment_29">
+    <title lang="en">Billy Bam Bam - Colouring Box</title>
     <category lang="en">Kids</category>
   </programme>
   <programme start="20270102041500 +0000" stop="20270102042500 +0000" channel="entertainment_30">
@@ -6986,6 +6866,146 @@
   </programme>
   <programme start="20270102231500 +0000" stop="20270102232500 +0000" channel="entertainment_30">
     <title lang="en">King Şakir - Peyami's List</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270102232500 +0000" stop="20270102234000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Food Wars</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270102234000 +0000" stop="20270102235000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - The Mall Far Far Away</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270102235000 +0000" stop="20270103000000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Broken TV</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103001500 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Alone and Furious</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103001500 +0000" stop="20270103002500 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Goldenday</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103002500 +0000" stop="20270103004000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Housework</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103004000 +0000" stop="20270103005000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Super Joystick</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103005000 +0000" stop="20270103010500 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Dads Are Competing</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103010500 +0000" stop="20270103011500 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Raiders Of The Lost Bone</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103011500 +0000" stop="20270103012500 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - There's Someone Inside Me</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103012500 +0000" stop="20270103014000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Necati The Bug</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103014000 +0000" stop="20270103015000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Chicks on The Loose</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103015000 +0000" stop="20270103020000 +0000" channel="entertainment_30">
+    <title lang="en">King Şakir - Origami</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103021000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Halloween Bear</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103021000 +0000" stop="20270103021500 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Wandering Spirits</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103021500 +0000" stop="20270103022000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Mirror, Mirror On The Wall</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103022000 +0000" stop="20270103023000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Grizzy The Wizard</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103023500 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Tough Medicine</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103023500 +0000" stop="20270103024500 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Tai Chi Lemmings</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103024500 +0000" stop="20270103025000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Domestic Shaolin</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103025000 +0000" stop="20270103030000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Peaceable Enemies</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103031000 +0000" channel="entertainment_30">
+    <title lang="en">Mr Bean Animated - Trophy Bean</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103031000 +0000" stop="20270103032000 +0000" channel="entertainment_30">
+    <title lang="en">Mr Bean Animated - A Day In Bed</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103032000 +0000" stop="20270103033000 +0000" channel="entertainment_30">
+    <title lang="en">Mr Bean Animated - Karting Bean</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103034500 +0000" channel="entertainment_30">
+    <title lang="en">Mr Bean Animated - Bowled Over</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103034500 +0000" stop="20270103035500 +0000" channel="entertainment_30">
+    <title lang="en">Mr Bean Animated - Sample Sale</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103035500 +0000" stop="20270103041500 +0000" channel="entertainment_30">
+    <title lang="en">Be Cool, Scooby-Doo! - Where There's a Will There's a Wraith</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103042500 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Drawer Puzzles</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103042500 +0000" stop="20270103043000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Double Trouble</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103043500 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Happy Birthday Grizzy!</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103043500 +0000" stop="20270103044500 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - The War of the Lambs</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103045000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Ultra Wool</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103045000 +0000" stop="20270103050000 +0000" channel="entertainment_30">
+    <title lang="en">Grizzy and the Lemmings - Lemming Hoods</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103051000 +0000" channel="entertainment_30">
+    <title lang="en">Dino Ranch - Welcome to the Island</title>
+    <category lang="en">Kids</category>
+  </programme>
+  <programme start="20270103051000 +0000" stop="20270103053000 +0000" channel="entertainment_30">
+    <title lang="en">Dino Ranch - The Best Brother</title>
     <category lang="en">Kids</category>
   </programme>
 </tv>

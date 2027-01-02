@@ -152,26 +152,6 @@
     <display-name>sports_37</display-name>
     <icon src="https://assets.bein.com/mena/sites/3/2020/06/2023_Alkass_8.png" />
   </channel>
-  <programme start="20270101193000 +0000" stop="20270101223000 +0000" channel="sports_0">
-    <title lang="en">Leeds United vs Everton - English Premier League 2026/2027 - Week 19</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="sports_0">
-    <title lang="en">EPL Netbusters - 2026/2027 EP 17</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102005800 +0000" channel="sports_0">
-    <title lang="en">Millwall vs Wolverhampton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
-    <category lang="en">English League - Championship</category>
-  </programme>
-  <programme start="20270102005800 +0000" stop="20270102012500 +0000" channel="sports_0">
-    <title lang="en">The Big Interview 2026-2027</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270102012500 +0000" stop="20270102040000 +0000" channel="sports_0">
-    <title lang="en">Dallas vs Houston - NBA Season - 2026</title>
-    <category lang="en">Basketball - NBA</category>
-  </programme>
   <programme start="20270102040000 +0000" stop="20270102070000 +0000" channel="sports_0">
     <title lang="en">Baltimore Ravens @ Cicinnati Bengals - NFL -National Football League  - 2026/27</title>
     <category lang="en">NFL- National Football League</category>
@@ -220,21 +200,33 @@
     <title lang="en">Arsenal vs Ipswich Town - English Premier League 2026/2027 - Week 19</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101225300 +0000" channel="sports_1">
-    <title lang="en">Aston Villa vs Liverpool - English Premier League 2026/2027 - Week 18</title>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="sports_0">
+    <title lang="en">Liverpool vs Coventry City - English Premier League 2026/2027 - Week 19</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101225300 +0000" stop="20270102003700 +0000" channel="sports_1">
-    <title lang="en">Ipswich Town vs Chelsea - English Premier League 2026/2027 - Week 18</title>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="sports_0">
+    <title lang="en">Espanyol vs Barcelona - Spanish LaLiga 2026/2027 - Week 18</title>
+    <category lang="en">Spanish League - Primera División</category>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="sports_0">
+    <title lang="en">EPL Netbusters - 2026/2027 EP 17</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102003700 +0000" stop="20270102022400 +0000" channel="sports_1">
-    <title lang="en">Burnley vs Sheffield United - EFL - English Football League  SkyBet - Championship 2026/2027</title>
-    <category lang="en">English League - Championship</category>
-  </programme>
-  <programme start="20270102022400 +0000" stop="20270102041200 +0000" channel="sports_1">
-    <title lang="en">Al Nassr Club (KSA) vs Al Wasl FC (UAE) - AFC Champions League Elite 2026/2027 - MD 3</title>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="sports_0">
+    <title lang="en">In the Footsteps of Nuno Mendes</title>
     <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="sports_0">
+    <title lang="en">The Big Interview 2026-2027</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103050000 +0000" channel="sports_0">
+    <title lang="en">Brighton &amp; Hove Albion vs Manchester United - English Premier League 2026/2027 - Week 19</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103073000 +0000" channel="sports_0">
+    <title lang="en">Arsenal vs Ipswich Town - English Premier League 2026/2027 - Week 19</title>
+    <category lang="en">English Premier League</category>
   </programme>
   <programme start="20270102041200 +0000" stop="20270102043900 +0000" channel="sports_1">
     <title lang="en">EPL Stories  2026/2027 EP.24</title>
@@ -292,35 +284,31 @@
     <title lang="en">Burnley vs Sheffield United - EFL - English Football League  SkyBet - Championship 2026/2027</title>
     <category lang="en">English League - Championship</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101224500 +0000" channel="sports_2">
-    <title lang="en">Accrington Stanley vs Shrewsbury Town - EFL - English Football League  SkyBet - League Two 2026/2027</title>
-    <category lang="en">English League - League Two</category>
-  </programme>
-  <programme start="20270101224500 +0000" stop="20270102003000 +0000" channel="sports_2">
-    <title lang="en">Wrexham vs Bolton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
-    <category lang="en">English League - Championship</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="sports_2">
-    <title lang="en">Ligue 1 Show - 2026/2027</title>
-    <category lang="en">French League - Ligue 1</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="sports_2">
-    <title lang="en">La St Pierre de Milizac vs PSG - French Cup -  2026</title>
-    <category lang="en">French Cup</category>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="sports_2">
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="sports_1">
     <title lang="en">EPL Stories  2026/2027 EP.24</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102034500 +0000" channel="sports_2">
-    <title lang="en">Millwall vs Wolverhampton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="sports_1">
+    <title lang="en">The Big Interview 2026-2027</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103024500 +0000" channel="sports_1">
+    <title lang="en">Liverpool vs Coventry City - English Premier League 2026/2027 - Week 19</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103024500 +0000" stop="20270103043000 +0000" channel="sports_1">
+    <title lang="en">Lorient vs Auxerre - French Ligue 1 2026/2027 - Week 15</title>
+    <category lang="en">French League - Ligue 1</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103061500 +0000" channel="sports_1">
+    <title lang="en">Wrexham vs Bolton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
     <category lang="en">English League - Championship</category>
   </programme>
-  <programme start="20270102034500 +0000" stop="20270102053000 +0000" channel="sports_2">
+  <programme start="20270102034500 +0000" stop="20270102053200 +0000" channel="sports_2">
     <title lang="en">Accrington Stanley vs Shrewsbury Town - EFL - English Football League  SkyBet - League Two 2026/2027</title>
     <category lang="en">English League - League Two</category>
   </programme>
-  <programme start="20270102053000 +0000" stop="20270102072000 +0000" channel="sports_2">
+  <programme start="20270102053200 +0000" stop="20270102072000 +0000" channel="sports_2">
     <title lang="en">Burnley vs Sheffield United - EFL - English Football League  SkyBet - Championship 2026/2027</title>
     <category lang="en">English League - Championship</category>
   </programme>
@@ -332,11 +320,11 @@
     <title lang="en">Arabic teams, behind the scene during the World Cup 2026</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102091500 +0000" stop="20270102110000 +0000" channel="sports_2">
+  <programme start="20270102091500 +0000" stop="20270102110200 +0000" channel="sports_2">
     <title lang="en">Accrington Stanley vs Shrewsbury Town - EFL - English Football League  SkyBet - League Two 2026/2027</title>
     <category lang="en">English League - League Two</category>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102125000 +0000" channel="sports_2">
+  <programme start="20270102110200 +0000" stop="20270102125000 +0000" channel="sports_2">
     <title lang="en">Wrexham vs Bolton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
     <category lang="en">English League - Championship</category>
   </programme>
@@ -364,25 +352,21 @@
     <title lang="en">Rayo Vallecano vs Atletico Madrid - Spanish LaLiga 2026/2027 - Week 18</title>
     <category lang="en">Spanish League - Primera División</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="sports_3">
-    <title lang="en">Ligue 1 Mid-Season Review</title>
-    <category lang="en">French League - Ligue 1</category>
+  <programme start="20270102234500 +0000" stop="20270103013000 +0000" channel="sports_2">
+    <title lang="en">Levante vs Valencia - Spanish LaLiga 2026/2027 - Week 18</title>
+    <category lang="en">Spanish League - Primera División</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270102001500 +0000" channel="sports_3">
-    <title lang="en">Strasbourg vs PSG - French Ligue 1 2026/2027 - Week 7</title>
-    <category lang="en">French League - Ligue 1</category>
+  <programme start="20270103013000 +0000" stop="20270103031500 +0000" channel="sports_2">
+    <title lang="en">Real Sociedad vs Osasuna - Spanish LaLiga 2026/2027 - Week 18</title>
+    <category lang="en">Spanish League - Primera División</category>
   </programme>
-  <programme start="20270102001500 +0000" stop="20270102020000 +0000" channel="sports_3">
-    <title lang="en">PSG vs Lyon - French Ligue 1 2026/2027 - Week 8</title>
-    <category lang="en">French League - Ligue 1</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="sports_3">
+  <programme start="20270103031500 +0000" stop="20270103034500 +0000" channel="sports_2">
     <title lang="en">Ligue 1 Show - 2026/2027</title>
     <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102041500 +0000" channel="sports_3">
-    <title lang="en">Havre AC vs PSG - French Ligue 1 2026/2027 - Week 9</title>
-    <category lang="en">French League - Ligue 1</category>
+  <programme start="20270103034500 +0000" stop="20270103053000 +0000" channel="sports_2">
+    <title lang="en">Granada vs Almeria - LaLiga Hypermotion 2026/2027</title>
+    <category lang="en">Spanish League - Segunda Division</category>
   </programme>
   <programme start="20270102041500 +0000" stop="20270102060000 +0000" channel="sports_3">
     <title lang="en">PSG vs Troyes - French Ligue 1 2026/2027 - Week 10</title>
@@ -432,21 +416,21 @@
     <title lang="en">Brentford vs Crystal Palace - English Premier League 2026/2027 - Week 19</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101224500 +0000" channel="sports_4">
-    <title lang="en">East Bengal vs Al Hussein - AFC Champions League Two 2026/2027 - MD 5</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270102234500 +0000" stop="20270103013000 +0000" channel="sports_3">
+    <title lang="en">Valladolid vs Burgos - LaLiga Hypermotion 2026/2027</title>
+    <category lang="en">Spanish League - Segunda Division</category>
   </programme>
-  <programme start="20270101224500 +0000" stop="20270102003000 +0000" channel="sports_4">
-    <title lang="en">Al Seeb vs Al Shorta - AFC Champions League Two 2026/2027 - MD 5</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="sports_3">
+    <title lang="en">Ligue 1 Show - 2026/2027</title>
+    <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="sports_4">
-    <title lang="en">Al Nassr vs Al Sadd - AFC Champions League Elite 2026/2027 - MD 5</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103020000 +0000" stop="20270103034500 +0000" channel="sports_3">
+    <title lang="en">Monaco vs Nice - French Ligue 1 2026/2027 - Week 15</title>
+    <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102024500 +0000" channel="sports_4">
-    <title lang="en">Neftchi vs Al Hilal - AFC Champions League Elite 2026/2027 - MD 5</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103034500 +0000" stop="20270103053000 +0000" channel="sports_3">
+    <title lang="en">Brest vs Marseille - French Ligue 1 2026/2027 - Week 15</title>
+    <category lang="en">French League - Ligue 1</category>
   </programme>
   <programme start="20270102024500 +0000" stop="20270102044500 +0000" channel="sports_4">
     <title lang="en">Tractor vs Al Wasl - AFC Champions League Elite 2026/2027 - MD 5</title>
@@ -504,25 +488,21 @@
     <title lang="en">Sunderland vs Hull City - English Premier League 2026/2027 - Week 19</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101211500 +0000" stop="20270101230200 +0000" channel="sports_5">
-    <title lang="en">CR Belouizdad (ALG) vs Red Arrows FC (ZAM) - CAF Confederations Cup 2026/27 MD1</title>
-    <category lang="en">Football</category>
+  <programme start="20270102235000 +0000" stop="20270103014000 +0000" channel="sports_4">
+    <title lang="en">Toulouse vs Angers - French Ligue 1 2026/2027 - Week 15</title>
+    <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270101230200 +0000" stop="20270101233000 +0000" channel="sports_5">
-    <title lang="en">Zamalek (EGY) vs Club Africain (TUN) - CAF Champions League 2026/27 MD1</title>
-    <category lang="en">CAF Champions league</category>
+  <programme start="20270103014000 +0000" stop="20270103021000 +0000" channel="sports_4">
+    <title lang="en">Al Shamal vs Al Ahli - AFC Champions League Elite 2026/2027 - MD 5</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102013000 +0000" channel="sports_5">
-    <title lang="en">APL (ANG) vs Nouadhibou (MRT) - CAF Champions League 2026/27 MD1</title>
-    <category lang="en">CAF Champions league</category>
+  <programme start="20270103021000 +0000" stop="20270103035500 +0000" channel="sports_4">
+    <title lang="en">Kuwait SC vs Al Wahda - AFC Champions League Two 2026/2027 - MD 5</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102031500 +0000" channel="sports_5">
-    <title lang="en">Hilal (SUD) vs Horoya (GUI) - CAF Champions League 2026/27 MD1</title>
-    <category lang="en">CAF Champions league</category>
-  </programme>
-  <programme start="20270102031500 +0000" stop="20270102034500 +0000" channel="sports_5">
-    <title lang="en">Pyramids (EGY) vs MAS De Fes (MAR) - CAF Champions League 2026/27 MD1</title>
-    <category lang="en">CAF Champions league</category>
+  <programme start="20270103035500 +0000" stop="20270103054700 +0000" channel="sports_4">
+    <title lang="en">Al Jazira vs Gol Gohar - AFC Champions League Two 2026/2027 - MD 5</title>
+    <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102034500 +0000" stop="20270102053000 +0000" channel="sports_5">
     <title lang="en">Durban City FC vs Azam FC - CAF Confederations Cup 2026/27 MD2</title>
@@ -564,11 +544,11 @@
     <title lang="en">Nottingham Forest vs Fulham - English Premier League 2026/2027 - Week 19</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102171500 +0000" stop="20270102174500 +0000" channel="sports_5">
+  <programme start="20270102171500 +0000" stop="20270102175000 +0000" channel="sports_5">
     <title lang="en">ASKO de Kara vs Al Ahly FC - CAF Confederations Cup 2026/27 MD2</title>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20270102174500 +0000" stop="20270102195000 +0000" channel="sports_5">
+  <programme start="20270102175000 +0000" stop="20270102195000 +0000" channel="sports_5">
     <title lang="en">CD Primeiro de Agosto vs Raja CA - CAF Confederations Cup 2026/27 MD2</title>
     <category lang="en">Football</category>
   </programme>
@@ -580,11 +560,23 @@
     <title lang="en">Nottingham Forest vs Fulham - English Premier League 2026/2027 - Week 19</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101221500 +0000" stop="20270101230000 +0000" channel="sports_6">
-    <title lang="en">Christian Harrison (USA) / Xinran Sun (CHN) vs Neal Skupski (GBR)  / Kevin Krawietz (GER) - Men's Do</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270102234500 +0000" stop="20270103013000 +0000" channel="sports_5">
+    <title lang="en">Troyes vs Rennes - French Ligue 1 2026/2027 - Week 15</title>
+    <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102050000 +0000" channel="sports_6">
+  <programme start="20270103013000 +0000" stop="20270103031500 +0000" channel="sports_5">
+    <title lang="en">MC Alger vs Zamalek SC - CAF Champions League 2026/27 MD2</title>
+    <category lang="en">CAF Champions league</category>
+  </programme>
+  <programme start="20270103031500 +0000" stop="20270103050000 +0000" channel="sports_5">
+    <title lang="en">Orlando Pirates vs RS Berkane - CAF Champions League 2026/27 MD2</title>
+    <category lang="en">CAF Champions league</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="sports_5">
+    <title lang="en">FC Nouadhibou vs EST - CAF Champions League 2026/27 MD2</title>
+    <category lang="en">CAF Champions league</category>
+  </programme>
+  <programme start="20270101231500 +0000" stop="20270102050000 +0000" channel="sports_6">
     <title lang="en">Day 2 - Morning Session -  United Cup - 2027</title>
     <category lang="en">Tennis</category>
   </programme>
@@ -616,25 +608,9 @@
     <title lang="en">Day 3 - Morning Session -  United Cup - 2027</title>
     <category lang="en">Tennis</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101223800 +0000" channel="sports_7">
-    <title lang="en">DTM - Hockenheim Round - Race 1</title>
-    <category lang="en">MotorSports</category>
-  </programme>
-  <programme start="20270101223800 +0000" stop="20270102000000 +0000" channel="sports_7">
-    <title lang="en">DTM - Hockenheim Round - Race 2</title>
-    <category lang="en">MotorSports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102014500 +0000" channel="sports_7">
-    <title lang="en">Philadelphia vs Phoenix - NBA Season - 2026</title>
-    <category lang="en">Basketball - NBA</category>
-  </programme>
-  <programme start="20270102014500 +0000" stop="20270102025500 +0000" channel="sports_7">
-    <title lang="en">Practice 1 - F1 Belgian Grand Prix - 2026</title>
-    <category lang="en">Formula One World Championship</category>
-  </programme>
-  <programme start="20270102025500 +0000" stop="20270102040500 +0000" channel="sports_7">
-    <title lang="en">Practice 2 - F1 Belgian Grand Prix - 2026</title>
-    <category lang="en">Formula One World Championship</category>
+  <programme start="20270103050000 +0000" stop="20270103093000 +0000" channel="sports_6">
+    <title lang="en">Day 3 - Morning Session -  United Cup - 2027</title>
+    <category lang="en">Tennis</category>
   </programme>
   <programme start="20270102040500 +0000" stop="20270102051500 +0000" channel="sports_7">
     <title lang="en">Practice 3 - F1 Belgian Grand Prix - 2026</title>
@@ -672,25 +648,29 @@
     <title lang="en">Brest vs Marseille - French Ligue 1 2026/2027 - Week 15</title>
     <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270102180000 +0000" stop="20270102212500 +0000" channel="sports_7">
+  <programme start="20270102180000 +0000" stop="20270102203000 +0000" channel="sports_7">
     <title lang="en">Baltimore Ravens @ Cicinnati Bengals - NFL -National Football League  - 2026/27</title>
     <category lang="en">NFL- National Football League</category>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270102212500 +0000" channel="sports_7">
+    <title lang="en">Highlight - F1 British Grand Prix - 2026</title>
+    <category lang="en">Formula One World Championship</category>
   </programme>
   <programme start="20270102212500 +0000" stop="20270103003000 +0000" channel="sports_7">
     <title lang="en">Detroit Lions @ Chicago Bears - NFL -National Football League  - 2026/27</title>
     <category lang="en">NFL- National Football League</category>
   </programme>
-  <programme start="20270101193000 +0000" stop="20270101223000 +0000" channel="sports_8">
-    <title lang="en">Longines Global Champions Tour - Valkenswaard  Jumping - Grand Prix</title>
-    <category lang="en">Equestrian</category>
+  <programme start="20270103003000 +0000" stop="20270103023000 +0000" channel="sports_7">
+    <title lang="en">Brest vs Marseille - French Ligue 1 2026/2027 - Week 15</title>
+    <category lang="en">French League - Ligue 1</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270102001200 +0000" channel="sports_8">
-    <title lang="en">Longines Global Champions Tour - Vienna  Jumping - Round 1 Competition Team</title>
-    <category lang="en">Equestrian</category>
+  <programme start="20270103023000 +0000" stop="20270103050000 +0000" channel="sports_7">
+    <title lang="en">Dallas vs Houston - NBA Season - 2026</title>
+    <category lang="en">Basketball - NBA</category>
   </programme>
-  <programme start="20270102001200 +0000" stop="20270102014200 +0000" channel="sports_8">
-    <title lang="en">Longines Global Champions Tour - Vienna  Jumping - Round 2 Competition Team</title>
-    <category lang="en">Equestrian</category>
+  <programme start="20270103050000 +0000" stop="20270103063800 +0000" channel="sports_7">
+    <title lang="en">DTM - Hockenheim Round - Race 1</title>
+    <category lang="en">MotorSports</category>
   </programme>
   <programme start="20270102014200 +0000" stop="20270102042700 +0000" channel="sports_8">
     <title lang="en">Longines Global Champions Tour - Vienna  Jumping - Against The Clock With Jump Off</title>
@@ -740,45 +720,21 @@
     <title lang="en">Washington Commanders @ Jacksonville Jaguars - NFL -National Football League  - 2026/27</title>
     <category lang="en">NFL- National Football League</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_9">
-    <title lang="en">Al Hassad</title>
-    <category lang="en">Sports News</category>
+  <programme start="20270103003000 +0000" stop="20270103024500 +0000" channel="sports_8">
+    <title lang="en">LGCT Grand Prix - Longines Global Champions Tour - Rabat  Jumping - Grand Prix</title>
+    <category lang="en">Equestrian</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="sports_9">
-    <title lang="en">News Bulletin - Live Studio @02:00</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103024500 +0000" stop="20270103031500 +0000" channel="sports_8">
+    <title lang="en">HL H.H.the Father Amirs prix 2026 – Accumulator 1.40 meters – Week 3</title>
+    <category lang="en">Equestrian</category>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="sports_9">
-    <title lang="en">Al Hassila   - 2/01/27</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103031500 +0000" stop="20270103043500 +0000" channel="sports_8">
+    <title lang="en">Day 1 - Longines Global Champions Tour – Miami Beach Round 2026</title>
+    <category lang="en">Equestrian</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="sports_9">
-    <title lang="en">News Bulletin - Live Studio @02:00</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102004500 +0000" channel="sports_9">
-    <title lang="en">Special Interview  - 1/01/27</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102004500 +0000" stop="20270102010000 +0000" channel="sports_9">
-    <title lang="en">Special Report - 1/01/27</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_9">
-    <title lang="en">Al Hassad</title>
-    <category lang="en">Sports News</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="sports_9">
-    <title lang="en">News Bulletin - Live Studio @02:00</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="sports_9">
-    <title lang="en">The Net - NEWS</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_9">
-    <title lang="en">Al Hassad</title>
-    <category lang="en">Sports News</category>
+  <programme start="20270103043500 +0000" stop="20270103053500 +0000" channel="sports_8">
+    <title lang="en">Day 1 - Longines Global Champions Tour – Miami Beach Round 2026</title>
+    <category lang="en">Equestrian</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="sports_9">
     <title lang="en">News Bulletin - Live Studio @02:00</title>
@@ -816,9 +772,13 @@
     <title lang="en">News Bulletin - Live Studio @02:00</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="sports_9">
+  <programme start="20270102083000 +0000" stop="20270102084500 +0000" channel="sports_9">
     <title lang="en">Football Legends - News</title>
     <category lang="en">Sports News</category>
+  </programme>
+  <programme start="20270102084500 +0000" stop="20270102090000 +0000" channel="sports_9">
+    <title lang="en">Special Report - 1/01/27</title>
+    <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="sports_9">
     <title lang="en">Al Hassad</title>
@@ -944,13 +904,53 @@
     <title lang="en">News Bulletin - Live Studio @02:00</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101221500 +0000" stop="20270102001000 +0000" channel="sports_10">
-    <title lang="en">Japan vs DPR Korea - Semi-final - FIFA U-17 Women's World Cup 2026</title>
-    <category lang="en">Football</category>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="sports_9">
+    <title lang="en">Al Hassila   - 3/01/27</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102001000 +0000" stop="20270102020000 +0000" channel="sports_10">
-    <title lang="en">Brazil vs Nigeria - Semi-final - FIFA U-17 Women's World Cup 2026</title>
-    <category lang="en">Football</category>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="sports_9">
+    <title lang="en">News Bulletin - Live Studio @02:00</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103004500 +0000" channel="sports_9">
+    <title lang="en">Special Interview  - 2/01/27</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103004500 +0000" stop="20270103010000 +0000" channel="sports_9">
+    <title lang="en">Special Report - 2/01/27</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_9">
+    <title lang="en">Al Hassad</title>
+    <category lang="en">Sports News</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="sports_9">
+    <title lang="en">News Bulletin - Live Studio @02:00</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="sports_9">
+    <title lang="en">NBA Action 2026/2027</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_9">
+    <title lang="en">Al Hassad</title>
+    <category lang="en">Sports News</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="sports_9">
+    <title lang="en">News Bulletin - Live Studio @02:00</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103044500 +0000" channel="sports_9">
+    <title lang="en">Special Interview  - 2/01/27</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103050000 +0000" channel="sports_9">
+    <title lang="en">Special Report - 2/01/27</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="sports_9">
+    <title lang="en">News Bulletin - Live Studio @02:00</title>
+    <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102020000 +0000" stop="20270102060500 +0000" channel="sports_10">
     <title lang="en">Morning Session - World Athletics Indoor Champions 2026</title>
@@ -988,33 +988,13 @@
     <title lang="en">DPR Korea s Brazil - Third Place - FIFA U-17 Women's World Cup 2026</title>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20270101193000 +0000" stop="20270101223000 +0000" channel="sports_11">
-    <title lang="en">Leeds United vs Everton - English Premier League 2026/2027 - Week 19</title>
-    <category lang="en">English Premier League</category>
+  <programme start="20270102233000 +0000" stop="20270103020000 +0000" channel="sports_10">
+    <title lang="en">Japan vs Nigeria - Final - FIFA U-17 Women's World Cup 2026</title>
+    <category lang="en">Football</category>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="sports_11">
-    <title lang="en">Aston Villa vs Leeds United - English Premier League 2026/2027 - Week 17</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="sports_11">
-    <title lang="en">Hull City vs Liverpool - English Premier League 2026/2027 - Week 17</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270101233000 +0000" stop="20270102003000 +0000" channel="sports_11">
-    <title lang="en">EN EPL Catchup 2026/27 | E19</title>
-    <category lang="en">Series</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="sports_11">
-    <title lang="en">Newcastle United vs Manchester City - English Premier League 2026/2027 - Week 17</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="sports_11">
-    <title lang="en">Coventry City vs Chelsea - English Premier League 2026/2027 - Week 17</title>
-    <category lang="en">English Premier League</category>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102040000 +0000" channel="sports_11">
-    <title lang="en">Dallas vs Houston - NBA Season - 2026</title>
-    <category lang="en">Basketball - NBA</category>
+  <programme start="20270103020000 +0000" stop="20270103061500 +0000" channel="sports_10">
+    <title lang="en">Morning Session - World Athletics Indoor Champions 2026</title>
+    <category lang="en">Athletics</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="sports_11">
     <title lang="en">EN EPL The Big Interview 2026/27 | E20</title>
@@ -1076,25 +1056,41 @@
     <title lang="en">Washington Commanders @ Jacksonville Jaguars - NFL -National Football League  - 2026/27</title>
     <category lang="en">NFL- National Football League</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101224100 +0000" channel="sports_12">
-    <title lang="en">Sheffield United vs Middlesbrough - EFL - English Football League  SkyBet - Championship 2026/2027</title>
-    <category lang="en">English League - Championship</category>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="sports_11">
+    <title lang="en">Aston Villa vs Liverpool - English Premier League 2026/2027 - Week 18</title>
+    <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101224100 +0000" stop="20270102003000 +0000" channel="sports_12">
-    <title lang="en">Peterborough United vs Wycombe Wanderers - EFL - English Football League  SkyBet - League One 2026/2</title>
-    <category lang="en">English League - League One</category>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="sports_11">
+    <title lang="en">Ipswich Town vs Chelsea - English Premier League 2026/2027 - Week 18</title>
+    <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="sports_12">
-    <title lang="en">EN Fast Zone 2026</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="sports_11">
+    <title lang="en">Newcastle United vs Manchester City - English Premier League 2026/2027 - Week 17</title>
+    <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102012500 +0000" channel="sports_12">
-    <title lang="en">EN NBA Action 26/27 Ep.10</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="sports_11">
+    <title lang="en">EN EPL The Big Interview 2026/27 | E20</title>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20270102012500 +0000" stop="20270102031500 +0000" channel="sports_12">
-    <title lang="en">Blackburn Rovers vs Birmingham City - EFL - English Football League  SkyBet - Championship 2026/2027</title>
-    <category lang="en">English League - Championship</category>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="sports_11">
+    <title lang="en">Coventry City vs Chelsea - English Premier League 2026/2027 - Week 17</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="sports_11">
+    <title lang="en">Manchester United vs Sunderland - English Premier League 2026/2027 - Week 18</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="sports_11">
+    <title lang="en">Fulham vs Arsenal - English Premier League 2026/2027 - Week 18</title>
+    <category lang="en">English Premier League</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="sports_11">
+    <title lang="en">EN EPL Stories 2026/27 | E31</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103073000 +0000" channel="sports_11">
+    <title lang="en">Brighton &amp; Hove Albion vs Manchester United - English Premier League 2026/2027 - Week 19</title>
+    <category lang="en">English Premier League</category>
   </programme>
   <programme start="20270102031500 +0000" stop="20270102050100 +0000" channel="sports_12">
     <title lang="en">Wrexham vs Blackburn Rovers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
@@ -1104,11 +1100,11 @@
     <title lang="en">Wimbledon 2026 Official Film</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102074500 +0000" channel="sports_12">
+  <programme start="20270102060000 +0000" stop="20270102074300 +0000" channel="sports_12">
     <title lang="en">Millwall vs Wolverhampton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
     <category lang="en">English League - Championship</category>
   </programme>
-  <programme start="20270102074500 +0000" stop="20270102093000 +0000" channel="sports_12">
+  <programme start="20270102074300 +0000" stop="20270102093000 +0000" channel="sports_12">
     <title lang="en">Wrexham vs Bolton Wanderers - EFL - English Football League  SkyBet - Championship 2026/2027</title>
     <category lang="en">English League - Championship</category>
   </programme>
@@ -1152,12 +1148,20 @@
     <title lang="en">Detroit Lions @ Chicago Bears - NFL -National Football League  - 2026/27</title>
     <category lang="en">NFL- National Football League</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_13">
-    <title lang="en">Castanet vs Marseille - Coupe de France Hommes - FOOTBALL 2026-2027</title>
+  <programme start="20270103003000 +0000" stop="20270103013000 +0000" channel="sports_12">
+    <title lang="en">Wimbledon 2026 Official Film</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102013000 +0000" channel="sports_13">
-    <title lang="en">Baltimore Ravens vs Cincinnati Bengals - NFL - J17 - Football Américain 2026-2027</title>
+  <programme start="20270103013000 +0000" stop="20270103031500 +0000" channel="sports_12">
+    <title lang="en">Accrington Stanley vs Shrewsbury Town - EFL - English Football League  SkyBet - League Two 2026/2027</title>
+    <category lang="en">English League - League Two</category>
+  </programme>
+  <programme start="20270103031500 +0000" stop="20270103050000 +0000" channel="sports_12">
+    <title lang="en">Burnley vs Sheffield United - EFL - English Football League  SkyBet - Championship 2026/2027</title>
+    <category lang="en">English League - Championship</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_12">
+    <title lang="en">US OPEN TENNIS CHAMPIONSHIPS 2026 REVIEW</title>
     <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102013000 +0000" stop="20270102043000 +0000" channel="sports_13">
@@ -1220,20 +1224,16 @@
     <title lang="en">Bein Story - Magazine 2026-2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_14">
-    <title lang="en">Coupe du Monde FIFA - Demi-finales - Football 2026</title>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_13">
+    <title lang="en">Nice vs Toulouse - Coupe de France Hommes - FOOTBALL 2026-2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="sports_14">
-    <title lang="en">Ep 17 Inside Fra - This is Paris - Football 2026-2027</title>
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_13">
+    <title lang="en">Lyon OU vs Nancy - Coupe de France Hommes - FOOTBALL 2026-2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102013000 +0000" channel="sports_14">
-    <title lang="en">France Gr Bretagne P01 - United Cup - Tennis 2026</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102033000 +0000" channel="sports_14">
-    <title lang="en">France Gr Bretagne P02 - United Cup - Tennis 2026</title>
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_13">
+    <title lang="en">Lens Us Reipertswiller - Coupe de France Hommes - Football 2026-2027</title>
     <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102033000 +0000" stop="20270102060000 +0000" channel="sports_14">
@@ -1280,17 +1280,17 @@
     <title lang="en">Mexique vs Angleterre - Coupe du Monde FIFA - HUITIEMES DE FINALE - FOOTBALL 2026</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_15">
-    <title lang="en">F1 Abu Dhabi Grand Prix - 2026 - Main Race</title>
-    <category lang="en">Formula One World Championship</category>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_14">
+    <title lang="en">Angleterre vs Croatie - Coupe du Monde FIFA - J07 - FOOTBALL 2026</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102005000 +0000" channel="sports_15">
-    <title lang="en">Hull City vs Liverpool - English Premier League 2026/2027</title>
-    <category lang="en">English Premier League</category>
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_14">
+    <title lang="en">Coupe du Monde FIFA - Petite Finale - Football 2026</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102005000 +0000" stop="20270102024000 +0000" channel="sports_15">
-    <title lang="en">Manchester United vs Nottingham Forest - English Premier League 2026/2027</title>
-    <category lang="en">English Premier League</category>
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_14">
+    <title lang="en">Argentine vs Suisse - Coupe du Monde FIFA - QUARTS DE FINALE - FOOTBALL 2026</title>
+    <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102024000 +0000" stop="20270102043000 +0000" channel="sports_15">
     <title lang="en">Crystal Palace vs Arsenal - English Premier League 2026/2027</title>
@@ -1304,11 +1304,11 @@
     <title lang="en">F1 Abu Dhabi Grand Prix - 2026 - Main Race</title>
     <category lang="en">Formula One World Championship</category>
   </programme>
-  <programme start="20270102082000 +0000" stop="20270102101000 +0000" channel="sports_15">
+  <programme start="20270102082000 +0000" stop="20270102101200 +0000" channel="sports_15">
     <title lang="en">Aston Villa vs Liverpool - English Premier League 2026/2027</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102101000 +0000" stop="20270102120000 +0000" channel="sports_15">
+  <programme start="20270102101200 +0000" stop="20270102120000 +0000" channel="sports_15">
     <title lang="en">Manchester United vs Nottingham Forest - English Premier League 2026/2027</title>
     <category lang="en">English Premier League</category>
   </programme>
@@ -1336,29 +1336,17 @@
     <title lang="en">Manchester United vs Nottingham Forest - English Premier League 2026/2027</title>
     <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_16">
-    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103005000 +0000" stop="20270103023500 +0000" channel="sports_15">
+    <title lang="en">Hull City vs Liverpool - English Premier League 2026/2027</title>
+    <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_16">
-    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103023500 +0000" stop="20270103042000 +0000" channel="sports_15">
+    <title lang="en">Brighton &amp; Hove Albion v Manchester United - English Premier League 2026/2027</title>
+    <category lang="en">English Premier League</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_16">
-    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_16">
-    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_16">
-    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_16">
-    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
-    <category lang="en">Sports General</category>
+  <programme start="20270103042000 +0000" stop="20270103061000 +0000" channel="sports_15">
+    <title lang="en">Everton vs Manchester City - English Premier League 2026/2027</title>
+    <category lang="en">English Premier League</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
@@ -1440,27 +1428,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_17">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_17">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_17">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_17">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_17">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_17">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_16">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -1544,27 +1532,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_18">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_17">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_18">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_17">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_18">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_17">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_18">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_17">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_18">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_17">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_18">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_17">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -1648,27 +1636,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_19">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_18">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_19">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_18">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_19">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_18">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_19">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_18">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_19">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_18">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_19">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_18">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -1752,27 +1740,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_20">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_19">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_20">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_19">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_20">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_19">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_20">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_19">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_20">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_19">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_20">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_19">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -1856,27 +1844,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_21">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_20">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_21">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_20">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_21">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_20">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_21">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_20">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_21">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_20">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_21">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_20">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -1960,27 +1948,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_22">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_21">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_22">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_21">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_22">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_21">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_22">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_21">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_22">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_21">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_22">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_21">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2064,27 +2052,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_23">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_22">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_23">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_22">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_23">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_22">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_23">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_22">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_23">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_22">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_23">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_22">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2168,27 +2156,27 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="sports_24">
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_23">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="sports_24">
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_23">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_24">
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_23">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="sports_24">
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_23">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_24">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_23">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="sports_24">
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_23">
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2272,16 +2260,28 @@
     <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_25">
-    <title lang="en">beIN SPORTS MAX</title>
+  <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="sports_24">
+    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="sports_25">
-    <title lang="en">beIN SPORTS MAX</title>
+  <programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="sports_24">
+    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_25">
-    <title lang="en">beIN SPORTS MAX</title>
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="sports_24">
+    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="sports_24">
+    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="sports_24">
+    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_24">
+    <title lang="en">beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - January - 2027</title>
     <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="sports_25">
@@ -2328,15 +2328,15 @@
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_26">
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_25">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="sports_26">
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_25">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_26">
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_25">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2384,15 +2384,15 @@
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_27">
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_26">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="sports_27">
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_26">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_27">
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_26">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2440,15 +2440,15 @@
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_28">
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_27">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="sports_28">
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_27">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_28">
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_27">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2496,15 +2496,15 @@
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_29">
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_28">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="sports_29">
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_28">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_29">
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_28">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2552,15 +2552,15 @@
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="sports_30">
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_29">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="sports_30">
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_29">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_30">
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_29">
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
@@ -2608,17 +2608,17 @@
     <title lang="en">beIN SPORTS MAX</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101180000 +0000" stop="20270102021500 +0000" channel="sports_31">
-    <title lang="en">Al Studio Al Tahlily Lekorat Al Qadam</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="sports_30">
+    <title lang="en">beIN SPORTS MAX</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102021500 +0000" stop="20270102023000 +0000" channel="sports_31">
-    <title lang="en">Ahdaf</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="sports_30">
+    <title lang="en">beIN SPORTS MAX</title>
+    <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102033000 +0000" channel="sports_31">
-    <title lang="en">Al Hasila</title>
-    <category lang="en">Entertainment</category>
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="sports_30">
+    <title lang="en">beIN SPORTS MAX</title>
+    <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102033000 +0000" stop="20270102063000 +0000" channel="sports_31">
     <title lang="en">Derby Al Kwuait</title>
@@ -2696,17 +2696,25 @@
     <title lang="en">Akhbar</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270102013000 +0000" channel="sports_32">
-    <title lang="en">Speed</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="sports_32">
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="sports_31">
     <title lang="en">Sport Confidential</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="sports_32">
-    <title lang="en">Al Hasila</title>
+  <programme start="20270103023000 +0000" stop="20270103041500 +0000" channel="sports_31">
+    <title lang="en">Derby Tunis</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103043000 +0000" channel="sports_31">
+    <title lang="en">Auto Mundial</title>
     <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="sports_31">
+    <title lang="en">King of the Court Beach Volleyball Championship</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="sports_31">
+    <title lang="en">Botolat Al Alam Lejmal Al Khayl Al Arabyia Al Asela</title>
+    <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102043000 +0000" channel="sports_32">
     <title lang="en">Tesaon Daqiqa</title>
@@ -2780,24 +2788,28 @@
     <title lang="en">Akhbar</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270101180000 +0000" stop="20270102000000 +0000" channel="sports_33">
-    <title lang="en">Gawlat Al Giad Al Arabyia</title>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="sports_32">
+    <title lang="en">King of the Court Beach Volleyball Championship</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sports_33">
-    <title lang="en">Followers</title>
+  <programme start="20270103003000 +0000" stop="20270103023000 +0000" channel="sports_32">
+    <title lang="en">Dawry Nojom Qatar</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="sports_32">
+    <title lang="en">FIBA World Basketball</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="sports_33">
-    <title lang="en">Dawry Al Darajah Al Thanya Al Qatary</title>
-    <category lang="en">Sports General</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="sports_33">
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="sports_32">
     <title lang="en">Akhbar</title>
     <category lang="en">News</category>
   </programme>
-  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="sports_33">
-    <title lang="en">The Contenders</title>
+  <programme start="20270103033000 +0000" stop="20270103050000 +0000" channel="sports_32">
+    <title lang="en">Dawry Al Darajah Al Thanya Al Qatary</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="sports_32">
+    <title lang="en">Sport Confidential</title>
     <category lang="en">Entertainment</category>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="sports_33">
@@ -2884,12 +2896,12 @@
     <title lang="en">Dawry Al Darajah Al Thanya Al Qatary</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101183000 +0000" stop="20270102001500 +0000" channel="sports_34">
-    <title lang="en">Dawry Abtal Al Khaleej Lel Andia</title>
+  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="sports_33">
+    <title lang="en">Dawry Nojom Qatar</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102001500 +0000" stop="20270102030000 +0000" channel="sports_34">
-    <title lang="en">Derby Tunis</title>
+  <programme start="20270103020000 +0000" stop="20270103070000 +0000" channel="sports_33">
+    <title lang="en">Butulat Al Khalij Lilbadil</title>
     <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102060000 +0000" channel="sports_34">
@@ -2964,6 +2976,26 @@
     <title lang="en">Mahrajan Qatar Lel Ebel</title>
     <category lang="en">Sports General</category>
   </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="sports_34">
+    <title lang="en">Sport Confidential</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103041500 +0000" channel="sports_34">
+    <title lang="en">Derby Tunis</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103043000 +0000" channel="sports_34">
+    <title lang="en">Auto Mundial</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="sports_34">
+    <title lang="en">King of the Court Beach Volleyball Championship</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="sports_34">
+    <title lang="en">Botolat Al Alam Lejmal Al Khayl Al Arabyia Al Asela</title>
+    <category lang="en">Sports General</category>
+  </programme>
   <programme start="20270101200000 +0000" stop="20270102043000 +0000" channel="sports_35">
     <title lang="en">Speed</title>
     <category lang="en">Sports General</category>
@@ -3028,16 +3060,28 @@
     <title lang="en">Qatar Stars League</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270102000000 +0000" channel="sports_36">
-    <title lang="en">Speed</title>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="sports_35">
+    <title lang="en">King of the Court Volleyball Championship</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="sports_36">
-    <title lang="en">The Council</title>
+  <programme start="20270103003000 +0000" stop="20270103023000 +0000" channel="sports_35">
+    <title lang="en">EXPO Stars League / Alwakra VS AlAhli</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102020000 +0000" stop="20270102024500 +0000" channel="sports_36">
-    <title lang="en">Asian Beach Volleyball Championship</title>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="sports_35">
+    <title lang="en">FIBA</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="sports_35">
+    <title lang="en">NEWS</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103050000 +0000" channel="sports_35">
+    <title lang="en">Second Division / Lusail VS Al Bidda</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="sports_35">
+    <title lang="en">SPORT CONFIDENTIAL</title>
     <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102024500 +0000" stop="20270102043000 +0000" channel="sports_36">
@@ -3092,16 +3136,16 @@
     <title lang="en">Asian Beach Volleyball Championship</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270101180000 +0000" stop="20270102021500 +0000" channel="sports_37">
-    <title lang="en">AMIR CUP Studio</title>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="sports_36">
+    <title lang="en">woman</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102021500 +0000" stop="20270102031500 +0000" channel="sports_37">
-    <title lang="en">Two and a Half</title>
+  <programme start="20270103023000 +0000" stop="20270103050000 +0000" channel="sports_36">
+    <title lang="en">4th West Asian Volleyball Club Championship Al Ittihad (Saudi Arabia) vs. Al Seeb (Oman)</title>
     <category lang="en">Sports General</category>
   </programme>
-  <programme start="20270102031500 +0000" stop="20270102033000 +0000" channel="sports_37">
-    <title lang="en">Goals</title>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="sports_36">
+    <title lang="en">Thenten wnoss</title>
     <category lang="en">Sports General</category>
   </programme>
   <programme start="20270102033000 +0000" stop="20270102051500 +0000" channel="sports_37">
@@ -3170,6 +3214,10 @@
   </programme>
   <programme start="20270102200000 +0000" stop="20270103020000 +0000" channel="sports_37">
     <title lang="en">Summary</title>
+    <category lang="en">Sports General</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103070000 +0000" channel="sports_37">
+    <title lang="en">Katara International Arabian Horse Festival Studio - Arabian Horse Tour</title>
     <category lang="en">Sports General</category>
   </programme>
 </tv>
